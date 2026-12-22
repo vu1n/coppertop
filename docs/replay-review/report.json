@@ -1,0 +1,113 @@
+{
+  "decision": "park",
+  "live": {
+    "capture": "unassessed",
+    "execution": "unscored",
+    "first_divergence": null,
+    "missing": [
+      "local archive and release objects",
+      "pinned simulator and assets",
+      "original per-step latent component witnesses"
+    ],
+    "native_view_check": "not_run",
+    "replay": "not_run",
+    "status": "unknown"
+  },
+  "manifest": {
+    "boundary": {
+      "frozen_actions_inclusive": [
+        4,
+        15
+      ],
+      "last_observation": 4,
+      "past_actions_inclusive": [
+        0,
+        3
+      ],
+      "prefix_outcome": null,
+      "time_ns": 200000000
+    },
+    "inventory": "manifests/clef-recovery/dev-archive-identities.json",
+    "inventory_sha256": "0b18bdc50073e78508b1363440eb08cc3314a15bef00775d30315ef4da935d30",
+    "recording_contract_unverified_against_bytes": {
+      "actions": "12D float32, 16 per query",
+      "actions_inclusive": [
+        0,
+        210
+      ],
+      "control_period_ns": 50000000,
+      "indices": "Observation 0 at reset. Action i maps observation i to i+1.",
+      "measured_query_times": null,
+      "mujoco": "3.3.1",
+      "observations_inclusive": [
+        0,
+        211
+      ],
+      "policy_seed": 20261006,
+      "reset": "Fresh Python/NumPy seed 1150, pretrain constructor 1000, reset 1150",
+      "schema": "generated_official_rollout v1",
+      "source_revisions": {
+        "robocasa": "456174f62b89b8fca99eaaf33949c29fec9cfc2a",
+        "robosuite": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+        "xiaomi": "0dd7aef8dc87296246aae812a1f59ccb708e5546"
+      },
+      "state": "16D native",
+      "task": "CoffeeSetupMug",
+      "terminated": null,
+      "truncated": null,
+      "xiaomi_weights": "3a6d0293bfa90759d34a7fc48c2c62413cd7bcf4"
+    },
+    "reported_archive": {
+      "archive_bytes": 163737600,
+      "archive_sha256": "75283c1f846bc1e4e67ae89185fbe51a7a0e2341b9938c7140b4c75641eeb44b",
+      "attempt": "mechanism-3ae4005ef2000970",
+      "cadence": 16,
+      "completion_receipt_sha256": "2dad6506dd3f4e6494c6be36d7ae346ece948b2d6119a591c3fad75b8b03998a",
+      "controls": 211,
+      "local_archive_sha256_reverified": "2026-10-11",
+      "manifest_sha256": "9f0c14b42b6b33b90b3dcda3923a5c3ca29f9a857efa102b55c3000959edc234",
+      "query_calls": 14,
+      "recorded_success": true,
+      "release": "6d2e1af9543e6bbee06443bcddea48c1e51bf5344aafd5fa18de0834d01d96f9",
+      "remote_objects_rechecked": false,
+      "seed": 1150,
+      "source_frames": 212,
+      "split": "development"
+    },
+    "synthetic": {
+      "end": "open prefix at observation 16",
+      "policy": "ramp-v1",
+      "reset": "position=seed, velocity=0",
+      "schema": "mechanism_replay_tape v1",
+      "seed": 1150,
+      "simulator": "integer-integrator-v1",
+      "tape_sha256": "4dd8100bfac22495c76d3d358092c29d8128ed9221811b2ce0ad286d91a95f08"
+    }
+  },
+  "synthetic": {
+    "capture": "structural checks passed",
+    "components": [
+      "controller",
+      "history",
+      "model",
+      "observables",
+      "observation",
+      "physics",
+      "rng",
+      "task"
+    ],
+    "continuation_steps": 12,
+    "execution": "unscored",
+    "first_divergence": null,
+    "history": [
+      0,
+      0,
+      2,
+      4
+    ],
+    "native_view": "exact",
+    "prefix_steps": 4,
+    "source_unchanged": true,
+    "status": "bounded_parity"
+  }
+}

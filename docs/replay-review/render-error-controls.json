@@ -1,0 +1,381 @@
+{
+  "scope": "llvmpipe synthetic scene, MuJoCo 3.3.1",
+  "source_sha256": {
+    "utils/binding_utils.py": "a3d2526fb2e60875e2c3a87b8828b8e3b512781708c80d0c96ee6024980896c8",
+    "renderers/context/egl_context.py": "72ff1e153da85b85a35ebd0350c4693d3b89ffd5e1f13ff49813b7a3ad4c51c6"
+  },
+  "cases": [
+    {
+      "case": "normal",
+      "clamp": false,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 0,
+          "before_read": [],
+          "rgb": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+          "flipped": "2a5d36ebf4a778d30f9eeb829f8d176f459ea927311ed6a4717bcd1d03e37ed1",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 0,
+          "before_read": [],
+          "rgb": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+          "flipped": "f4456e248900fc244f53ae3eab4670d785a4b7a6d549f27640d6513258a08577",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 0,
+          "before_read": [],
+          "rgb": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c",
+          "flipped": "03c99388ef7055983b5e9e7e87d367bd626fb942a91f38fb937cd55136e9f69e",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": true
+        }
+      ]
+    },
+    {
+      "case": "normal",
+      "clamp": true,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 0,
+          "before_read": [],
+          "rgb": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+          "flipped": "2a5d36ebf4a778d30f9eeb829f8d176f459ea927311ed6a4717bcd1d03e37ed1",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 0,
+          "before_read": [],
+          "rgb": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+          "flipped": "f4456e248900fc244f53ae3eab4670d785a4b7a6d549f27640d6513258a08577",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 0,
+          "before_read": [],
+          "rgb": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c",
+          "flipped": "03c99388ef7055983b5e9e7e87d367bd626fb942a91f38fb937cd55136e9f69e",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": true
+        }
+      ]
+    },
+    {
+      "case": "shininess",
+      "clamp": false,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glMaterial(invalid shininess: 192.000000 out range [0, 128.000000])": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "3e16dc971a193ecd7f432bbca823c644397951bac7e7bf30383bc0984699afa7",
+          "flipped": "3d3f47147545215f32e2f2af434300f1781b74d5d6bd126e5d1e0c363b6fdbfb",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": false
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glMaterial(invalid shininess: 192.000000 out range [0, 128.000000])": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "6c27dc11a87a0effcc27ee81017a365a463a9ab90b4e7d3c0543175a6e3e0c4c",
+          "flipped": "470091f7819234b8707ce7cbd488009eef09a68706a3944f1a15bbd5909e7c16",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": false
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glMaterial(invalid shininess: 192.000000 out range [0, 128.000000])": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "ab7c2453cae46d24eab4aab3c01abfacd32a7d0ee1f8a30ae235a36dade3502a",
+          "flipped": "0d8b194df645f8e3cd6e1bcbe0d31a4d95c3dfd5b48c8d715292f9f2f27b7357",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": false
+        }
+      ]
+    },
+    {
+      "case": "shininess",
+      "clamp": true,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "170b5f94689f4ba5943f27b4455eeff50974a8c8cc9824115d460e56e5367b89",
+          "flipped": "1714fe16ce0e53c925ac22c299c7f0c2db01b25d0adcb20a0afe673392b604f6",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "84ee27e2320830b3f805aa6e19836b980d898e907a8772c68874c0bc23d564b1",
+          "flipped": "50688dfa11bf29a5cd0f6d7c4f6548891da40b1922f298102792e8ec73820608",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "2134baa6bb956b757a4837e807cc27764bfd2c419c29756d46ab63270c705045",
+          "flipped": "a7f7e3012b997236e7e2f0e4767004ebc1a7c91e37a816cbdf075349d016ac76",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": true
+        }
+      ]
+    },
+    {
+      "case": "cutoff",
+      "clamp": false,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glLight": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "feab014b7d6d13fa3a74bd989467fdf2a931ca9bdf189477c23b8c13ceea2670",
+          "flipped": "78bf841748f17996244e2251ae6338862ce0def8cf10ee6eeb37ba9670100b66",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": false
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glLight": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "3a17955f63f9c4b28f937f1d80d124906ce798eb854db4c1ea0b75d1c4653952",
+          "flipped": "613de75832bb5f6f094a8eb26d76b336fbf4bd4fec20581f3b9ed1c05976a99c",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": false
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glLight": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "6a4132b725557b4007be8562c199460943418c5b94ca2dfb08bcf059daf154fe",
+          "flipped": "bd878c1e2db4f423ecae5da49b088b53e6047c6b807d047a4085e2eec39cb13a",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": false
+        }
+      ]
+    },
+    {
+      "case": "cutoff",
+      "clamp": true,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "bb72ed14d461233cff217447bdd7c0b851cdd525b0acb4e1ad04156c0403290f",
+          "flipped": "b30ffcbedfcecdb2a5865dd2b14ca4a6d346c203731f4fef32a6ea067c9d6a40",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "08d32726adbe400edc8b0e50ec9144d5d45667a2d283c695a8dd9f584b7eee1b",
+          "flipped": "e5a659f5292a90a75d6e981b14262cf02ed0d7afa9404e2081f4d7047f053769",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "984fe52936b3e081995f6bef34d03b54a555cb4cd3f6549987019f89f42968c8",
+          "flipped": "af808d1e53b20a398c0d43157bca95b33ac7bbb754e189f32bb00e6ef1332341",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": true
+        }
+      ]
+    }
+  ]
+}

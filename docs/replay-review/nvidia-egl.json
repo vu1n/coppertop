@@ -1,0 +1,54 @@
+{
+  "provider": "Runpod",
+  "cloud": "SECURE",
+  "events": [
+    {
+      "time": 1797913409.4043047,
+      "name": "ct-egl-cbb252487548c4a0",
+      "rate": 1.09,
+      "stopAt": "2026-12-22T04:33:29Z",
+      "cap_usd": 2,
+      "image": "python@sha256:139b4d7d7a59d354cc889099e972f4b3e1652b71ee03209024e74c76660d8ac7",
+      "probe_sha256": "3cd1c87ba1823aa9b9a5f5181bd06f906f180680e1aabdd1972e6b7290317dd2"
+    },
+    {
+      "time": 1797913410.6929984,
+      "pod": "uchf80f1vjy0tt",
+      "hourly": 1.09,
+      "status": "RUNNING",
+      "stop": "2026-12-22T04:33:29Z"
+    },
+    {
+      "time": 1797913411.424586,
+      "status": "RUNNING"
+    },
+    {
+      "time": 1797913422.3186238,
+      "result": {
+        "verified": true,
+        "driver": "NVIDIA L40S, 595.112.07",
+        "devices": 1,
+        "egl_vendor": "NVIDIA",
+        "egl_version": "1.5",
+        "gl_vendor": "NVIDIA Corporation",
+        "gl_renderer": "NVIDIA L40S/PCIe/SSE2",
+        "gl_version": "4.6.0 NVIDIA 595.112.07",
+        "pixels_verified": 16
+      }
+    },
+    {
+      "time": 1797913426.2583232,
+      "confirmed_absent": true
+    }
+  ],
+  "driver_capabilities": "compute,utility,graphics",
+  "disk_gb": 5,
+  "persistent_mounts": [],
+  "ports": [],
+  "restarts": "NEVER",
+  "independent_lookup_absent": true,
+  "simulator_resets": 0,
+  "policy_calls": 0,
+  "billed_usd": null,
+  "estimated_compute_usd": 0.005103
+}

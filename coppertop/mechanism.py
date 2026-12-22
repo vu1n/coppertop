@@ -115,6 +115,28 @@ class Tape:
         return store.put(canonical(self.record(provenance)))
 
 
+class ReplayMismatch(ValueError):
+    """First unequal field in a recorded reset or completed control."""
+
+    def __init__(self, step, field):
+        self.step = step
+        self.field = field
+        reason = 'Reset parity failed' if step == 0 else f'Replay parity failed at control {step}'
+        super().__init__(reason)
+
+
+def _first_difference(expected, actual):
+    if type(actual) is not Frame:
+        return 'frame'
+    for field in ('step', 'time_ns', 'components', 'success', 'terminated', 'truncated'):
+        if getattr(expected, field) != getattr(actual, field):
+            if field == 'components':
+                observed = dict(actual.components)
+                field = next(key for key, value in expected.components if observed[key] != value)
+            return field
+    return 'frame'
+
+
 def replay(factory, tape: Tape, *, prefix_steps: int, continuation_steps: int):
     """Compare reset, full prefix, then identical suffix in a fresh environment.
 
@@ -126,11 +148,13 @@ def replay(factory, tape: Tape, *, prefix_steps: int, continuation_steps: int):
         raise ValueError('Recorded prefix and nonempty continuation required')
     env = factory()
     try:
-        if env.reset(tape.seed) != tape.frames[0]:
-            raise ValueError('Reset parity failed')
+        reset = env.reset(tape.seed)
+        if reset != tape.frames[0]:
+            raise ReplayMismatch(0, _first_difference(tape.frames[0], reset))
         for index, action in enumerate(tape.actions[:prefix_steps + continuation_steps], 1):
-            if env.step(action) != tape.frames[index]:
-                raise ValueError(f'Replay parity failed at control {index}')
+            actual = env.step(action)
+            if actual != tape.frames[index]:
+                raise ReplayMismatch(index, _first_difference(tape.frames[index], actual))
         return {'prefix_steps': prefix_steps, 'continuation_steps': continuation_steps,
                 'status': 'bounded_parity', 'components': sorted(COMPONENTS)}
     finally:

@@ -1,0 +1,213 @@
+{
+  "scope": "llvmpipe synthetic scene, MuJoCo 3.3.1",
+  "source_sha256": {
+    "utils/binding_utils.py": "a3d2526fb2e60875e2c3a87b8828b8e3b512781708c80d0c96ee6024980896c8",
+    "renderers/context/egl_context.py": "72ff1e153da85b85a35ebd0350c4693d3b89ffd5e1f13ff49813b7a3ad4c51c6"
+  },
+  "cases": [
+    {
+      "case": "previous",
+      "clamp": false,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glMaterial(invalid shininess: -128.000000 out range [0, 128.000000])": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "57b01faab1ceb03e3476cacda12481905e948cdf0d8739b7f300dd0c1a0c86a4",
+          "flipped": "24889d104779569f47a947ba29e526b82c85c7a905c3860bbc75c2b947b57fa7",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": false
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glMaterial(invalid shininess: -128.000000 out range [0, 128.000000])": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "85a5a907dfe3f7a3e98ab3eb4a508e79eeed378bd52013d25959206bead04e95",
+          "flipped": "c8b864fb04eb90bfecaca60fe5a681149763a27220593b66a0add159d241742d",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": false
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [
+            "0x501"
+          ],
+          "driver_errors": {
+            "GL_INVALID_VALUE in glMaterial(invalid shininess: -128.000000 out range [0, 128.000000])": 1
+          },
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "e43819bd6fde9c527c5d0c6a008708ae74e04e183810ce29203bd90bcb952023",
+          "flipped": "533a4dd2fcd5be518619c7fe3f5d7a6a5d3f1de52c2cfd4e0e54da72cb5de277",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": false
+        }
+      ],
+      "preserve": false
+    },
+    {
+      "case": "previous",
+      "clamp": true,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "176be41014d3cfcbcd6a73378e49521a2001575dd91a0b1ef884633eade21be5",
+          "flipped": "a858bc7ed60ff2ae82dfb4d59f8683e5fd2ade9beb1843a35bfaff61d64344e0",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "2fe5cbe0c8a9f16204d38b31f7d5aacf0a2b454d2480371ced6a5445d2d7e782",
+          "flipped": "7390224f4d295fcedcf32e65f60ab98175338f653045d6fc63331e28efa03bd0",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "54c9dfb21e2ed52966f8cbeda20592c23e31e81a77466f46c24a170eabd2f792",
+          "flipped": "4c5f6ad9b265b931200e606cdd5285fb56842506bcc3ff8b76d7a8f670c94ff2",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": true
+        }
+      ],
+      "preserve": false
+    },
+    {
+      "case": "previous",
+      "clamp": false,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "samples": [
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "preserved": 1,
+          "previous_values": {
+            "0.75": 1
+          },
+          "debug_material": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "57b01faab1ceb03e3476cacda12481905e948cdf0d8739b7f300dd0c1a0c86a4",
+          "flipped": "24889d104779569f47a947ba29e526b82c85c7a905c3860bbc75c2b947b57fa7",
+          "matches": {
+            "video.left": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "preserved": 1,
+          "previous_values": {
+            "0.75": 1
+          },
+          "debug_material": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "85a5a907dfe3f7a3e98ab3eb4a508e79eeed378bd52013d25959206bead04e95",
+          "flipped": "c8b864fb04eb90bfecaca60fe5a681149763a27220593b66a0add159d241742d",
+          "matches": {
+            "video.right": "rgb"
+          },
+          "clean": true
+        },
+        {
+          "before_update": [],
+          "after_update": [],
+          "before_render": [],
+          "debug_setup": [],
+          "preserved": 1,
+          "previous_values": {
+            "0.75": 1
+          },
+          "debug_material": [],
+          "after_render": [],
+          "driver_errors": {},
+          "debug_query": [],
+          "out_of_range": 1,
+          "before_read": [],
+          "rgb": "e43819bd6fde9c527c5d0c6a008708ae74e04e183810ce29203bd90bcb952023",
+          "flipped": "533a4dd2fcd5be518619c7fe3f5d7a6a5d3f1de52c2cfd4e0e54da72cb5de277",
+          "matches": {
+            "video.wrist": "rgb"
+          },
+          "clean": true
+        }
+      ],
+      "preserve": true
+    }
+  ]
+}

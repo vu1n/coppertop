@@ -1,0 +1,51 @@
+{
+  "execute16": {
+    "archive_sha256": "75283c1f846bc1e4e67ae89185fbe51a7a0e2341b9938c7140b4c75641eeb44b",
+    "release": "6d2e1af9543e6bbee06443bcddea48c1e51bf5344aafd5fa18de0834d01d96f9",
+    "reset_sha256": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+    "first_chunk_f32_sha256": "2a2897759c9a0dd1dfe6a4e036bd6878f8294ea31b3846eda902c6dbe8d7f4a2",
+    "frame4_input_sha256": "d3d1a50a9e016d4ed8b55241a33a8d31e4aec023e5492a232e0772220ec444d7"
+  },
+  "execute8": {
+    "archive_sha256": "80511e4d15184a6184c336df4ca651163c8209cceace7c44fe03afc0f374914b",
+    "release": "2bd82d0ad8d910ee0e28b7406502605b3c392b04e52e45c52008273243fbb0c0",
+    "reset_sha256": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+    "first_chunk_f32_sha256": "2a2897759c9a0dd1dfe6a4e036bd6878f8294ea31b3846eda902c6dbe8d7f4a2",
+    "frame4_input_sha256": "4590411765f8274465c2e9cf502eeb1b7c12f563b54aead4cba5b0577fcb91e8"
+  },
+  "fresh_simulator_replay": false,
+  "matched_controls": 8,
+  "identical_native_state_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "action_8_matches": false,
+  "rgb_differences": [
+    {
+      "frame": 4,
+      "camera": "video.robot0_agentview_right",
+      "x": 34,
+      "y": 79,
+      "channel": "G",
+      "execute16": 49,
+      "execute8": 48
+    },
+    {
+      "frame": 7,
+      "camera": "video.robot0_agentview_left",
+      "x": 208,
+      "y": 114,
+      "channel": "B",
+      "execute16": 48,
+      "execute8": 47
+    }
+  ],
+  "frame4_exact": false
+}

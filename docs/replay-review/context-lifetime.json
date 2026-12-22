@@ -1,0 +1,181 @@
+{
+  "scope": "local synthetic scene, explicit collection",
+  "source_sha256": {
+    "utils/binding_utils.py": "a3d2526fb2e60875e2c3a87b8828b8e3b512781708c80d0c96ee6024980896c8",
+    "renderers/context/egl_context.py": "72ff1e153da85b85a35ebd0350c4693d3b89ffd5e1f13ff49813b7a3ad4c51c6"
+  },
+  "cases": [
+    {
+      "mode": "late",
+      "collect_at": 5,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mujoco": "3.3.1",
+      "old_fbo": 1,
+      "new_fbo": 1,
+      "old_collected_at_trigger": true,
+      "framebuffer_before": true,
+      "framebuffer_after": false,
+      "reads": 51,
+      "first_failure": 5,
+      "failures": 36,
+      "untouched": 36,
+      "errors": [
+        "0x506"
+      ],
+      "initial_views": {
+        "left": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+        "right": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+        "wrist": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c"
+      }
+    },
+    {
+      "mode": "owner",
+      "collect_at": 5,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mujoco": "3.3.1",
+      "old_fbo": 1,
+      "new_fbo": 1,
+      "old_collected_at_trigger": true,
+      "framebuffer_before": true,
+      "framebuffer_after": true,
+      "reads": 51,
+      "first_failure": null,
+      "failures": 0,
+      "untouched": 0,
+      "errors": [],
+      "initial_views": {
+        "left": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+        "right": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+        "wrist": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c"
+      }
+    },
+    {
+      "mode": "early",
+      "collect_at": 5,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mujoco": "3.3.1",
+      "old_fbo": 1,
+      "new_fbo": 1,
+      "old_collected_at_trigger": false,
+      "framebuffer_before": true,
+      "framebuffer_after": true,
+      "reads": 51,
+      "first_failure": null,
+      "failures": 0,
+      "untouched": 0,
+      "errors": [],
+      "initial_views": {
+        "left": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+        "right": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+        "wrist": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c"
+      }
+    },
+    {
+      "mode": "retain",
+      "collect_at": 5,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mujoco": "3.3.1",
+      "old_fbo": 1,
+      "new_fbo": 1,
+      "old_collected_at_trigger": false,
+      "framebuffer_before": true,
+      "framebuffer_after": true,
+      "reads": 51,
+      "first_failure": null,
+      "failures": 0,
+      "untouched": 0,
+      "errors": [],
+      "initial_views": {
+        "left": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+        "right": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+        "wrist": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c"
+      }
+    },
+    {
+      "mode": "late",
+      "collect_at": 11,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mujoco": "3.3.1",
+      "old_fbo": 1,
+      "new_fbo": 1,
+      "old_collected_at_trigger": true,
+      "framebuffer_before": true,
+      "framebuffer_after": false,
+      "reads": 51,
+      "first_failure": 11,
+      "failures": 18,
+      "untouched": 18,
+      "errors": [
+        "0x506"
+      ],
+      "initial_views": {
+        "left": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+        "right": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+        "wrist": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c"
+      }
+    },
+    {
+      "mode": "owner",
+      "collect_at": 11,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mujoco": "3.3.1",
+      "old_fbo": 1,
+      "new_fbo": 1,
+      "old_collected_at_trigger": true,
+      "framebuffer_before": true,
+      "framebuffer_after": true,
+      "reads": 51,
+      "first_failure": null,
+      "failures": 0,
+      "untouched": 0,
+      "errors": [],
+      "initial_views": {
+        "left": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+        "right": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+        "wrist": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c"
+      }
+    },
+    {
+      "mode": "early",
+      "collect_at": 11,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mujoco": "3.3.1",
+      "old_fbo": 1,
+      "new_fbo": 1,
+      "old_collected_at_trigger": false,
+      "framebuffer_before": true,
+      "framebuffer_after": true,
+      "reads": 51,
+      "first_failure": null,
+      "failures": 0,
+      "untouched": 0,
+      "errors": [],
+      "initial_views": {
+        "left": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+        "right": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+        "wrist": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c"
+      }
+    },
+    {
+      "mode": "retain",
+      "collect_at": 11,
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mujoco": "3.3.1",
+      "old_fbo": 1,
+      "new_fbo": 1,
+      "old_collected_at_trigger": false,
+      "framebuffer_before": true,
+      "framebuffer_after": true,
+      "reads": 51,
+      "first_failure": null,
+      "failures": 0,
+      "untouched": 0,
+      "errors": [],
+      "initial_views": {
+        "left": "846666bf9d9a88ff37cfd18b994f65bcb8e4a5a02abd5f66ef39e3fa9673d044",
+        "right": "d75440c1915ad8b2d9423af0f4f35830d7608433f5a7a548d5a7244da7616f94",
+        "wrist": "100e5708556ef3eb0b970f4c3b1fbe0551b5af201acc3c2e970ca4926ca2199c"
+      }
+    }
+  ]
+}

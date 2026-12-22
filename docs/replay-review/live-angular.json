@@ -1,0 +1,761 @@
+{
+  "decision": "park",
+  "first_divergence_step": 0,
+  "controls_executed": 0,
+  "policy_calls": 0,
+  "reference": "mechanism-3ae4005ef2000970",
+  "expected_reset": {
+    "step": 0,
+    "time_ns": 0,
+    "flags": [
+      false,
+      false,
+      false
+    ],
+    "arrays": {
+      "state.base_position": [
+        "float32",
+        [
+          3
+        ],
+        "17b2032d0f0c09f8566a8cef720706d5bfefede5d6f71ecd1c81b106c4934cef"
+      ],
+      "state.base_rotation": [
+        "float32",
+        [
+          4
+        ],
+        "16516fa9aa61f3c7dca1bf865d504725e4da617525914e972ee421d19c2e6588"
+      ],
+      "state.end_effector_position_relative": [
+        "float32",
+        [
+          3
+        ],
+        "ff153769e0df5512119a3af234feb4cd7957b96bb56f6e9b7ca6d6986f1bddfa"
+      ],
+      "state.end_effector_rotation_relative": [
+        "float32",
+        [
+          4
+        ],
+        "1564ae57a3c2bae65a4987dc199922154b86df7418870bd1eca3be9f5ddf9abf"
+      ],
+      "state.gripper_qpos": [
+        "float32",
+        [
+          2
+        ],
+        "807d7488cce3e52b09d7d447f2dcf38402abefcaa1648d3c22ea442d08b644ae"
+      ],
+      "video.robot0_agentview_left": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "16e8cf30342a9cae8daf401e52842493ad6b42dea080c492a685c90b47310c29"
+      ],
+      "video.robot0_agentview_right": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "42dff0acc56dd20422fdb459c08e265d230cb2aa5bd911d00b5c4cf12ff77bbe"
+      ],
+      "video.robot0_eye_in_hand": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "ff9f583e7edb210da22ef3ec0a7a6969d1cba7b30c37dd9d938f0b381e28632e"
+      ]
+    },
+    "instruction": "0fd4c8c9fc01e7eef776603b9946d6919c20bc955b11aa98d1fe85b765565f95",
+    "reset": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69"
+  },
+  "events": [
+    {
+      "timestamp": 1797911017.2012749,
+      "name": "ct-replay-84a8f2ff79cb",
+      "rates": {
+        "egress_gib_cost": "0.04000",
+        "cpu_hour_cost_sandbox": "0.141900",
+        "mem_gib_hour_cost_windows_sandbox": "0.024000",
+        "cpu_hour_cost_windows_sandbox": "0.212850",
+        "mem_gib_hour_cost_sandbox": "0.024000",
+        "gpu_hour_cost_l40s": "1.99000"
+      },
+      "reservation": "1.83095000",
+      "cap": 2,
+      "payload": "6521e1ab38d712cb3fcc46cad89739e03a3c0539770a8189f7917d23b0f87940",
+      "image": "im-uMab88d0cwA6MALkcTf5VW"
+    },
+    {
+      "timestamp": 1797911017.7518854,
+      "app": "ap-QU5IaMGF4ogecwOFGzD5kT"
+    },
+    {
+      "timestamp": 1797911018.3634915,
+      "sandbox": "sb-mZ9MJfhWYfRHnQTTy1RxuI"
+    },
+    {
+      "timestamp": 1797911156.1041253,
+      "status": 1,
+      "exitcode": 0
+    },
+    {
+      "timestamp": 1797911156.1059294,
+      "stage": "prepared",
+      "payload": "6521e1ab38d712cb3fcc46cad89739e03a3c0539770a8189f7917d23b0f87940"
+    },
+    {
+      "timestamp": 1797911156.1086278,
+      "run": "1",
+      "stage": "starting"
+    },
+    {
+      "timestamp": 1797911156.1092565,
+      "run": "1",
+      "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+    },
+    {
+      "timestamp": 1797911156.1099572,
+      "run": "1",
+      "frame": {
+        "step": 0,
+        "components": {
+          "controller": "e09bf5b19fb4af47ce86a74215aa6dbfc187a7a3986746526fe7dd775a2b4b7c",
+          "history": "9074b430b32f2bb31084345c15b5b09c0177171bb239ab9bc534f86e3fb2fa55",
+          "model": "a19858b6f68b517a8d73d581e1f0fca507056b2467bc2415cdaf617c7e39c7c2",
+          "observables": "d43b4a475addca8370a1d2d4567ba03a9e3782cfddfb6711cb44431a395f8b5b",
+          "observation": "65a652f9ed226e78fa057d7ba48f75ee9e6e294c1090475dce6a8bc6fa7976b1",
+          "physics": "5623cd2cc2d9a875df7df0cf01469498b96fdeb44e88df7514277f9428dbb4dc",
+          "rng": "a8188c203a6cf4f622c7160bb52cb3bb3d0b1894d224b470e6d8c5ba2d863197",
+          "task": "5e07ff6961e70ef16dd1bfb824150f9cd57ddddd944d842911a05e8ffbd144ea"
+        },
+        "source_mismatches": [
+          "reset",
+          "video.robot0_agentview_left",
+          "video.robot0_agentview_right",
+          "video.robot0_eye_in_hand"
+        ],
+        "repeat_mismatches": [],
+        "actual": {
+          "video.robot0_agentview_left": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "48512084bcf0a8fac800a2efb9eac87c596da68cff52fbcd296dcb07f74131c8"
+          ],
+          "video.robot0_agentview_right": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "ac97dcbc95c1f1db0e6bfabb01a18c70695c78a0568c6b10356eafd01c531fa2"
+          ],
+          "video.robot0_eye_in_hand": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "61c3dfed0a7e97a52d9bd242678b78c8005612fdb70b986e633cf79a63628c49"
+          ]
+        },
+        "reset": "178e73575725978c535c5ab6e961a22f02899c1d5cb9b41f42ceff62b01d605e",
+        "reset_diagnostic": {
+          "reset_with_archive_rgb": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+          "cameras": {
+            "video.robot0_agentview_left": {
+              "raw": {
+                "changed_pixels": 54331,
+                "changed_channels": 152736,
+                "max_abs": 89,
+                "above_one": 97266,
+                "increased": 147910,
+                "sum_abs": 344321
+              },
+              "cropped": {
+                "changed_pixels": 55016,
+                "changed_channels": 155864,
+                "max_abs": 65,
+                "above_one": 99294,
+                "increased": 150927,
+                "sum_abs": 331734
+              }
+            },
+            "video.robot0_agentview_right": {
+              "raw": {
+                "changed_pixels": 54683,
+                "changed_channels": 156539,
+                "max_abs": 67,
+                "above_one": 107352,
+                "increased": 152217,
+                "sum_abs": 342679
+              },
+              "cropped": {
+                "changed_pixels": 55242,
+                "changed_channels": 159048,
+                "max_abs": 57,
+                "above_one": 109036,
+                "increased": 155076,
+                "sum_abs": 330337
+              }
+            },
+            "video.robot0_eye_in_hand": {
+              "raw": {
+                "changed_pixels": 43244,
+                "changed_channels": 122685,
+                "max_abs": 76,
+                "above_one": 60438,
+                "increased": 119072,
+                "sum_abs": 215700
+              },
+              "cropped": {
+                "changed_pixels": 44932,
+                "changed_channels": 127942,
+                "max_abs": 57,
+                "above_one": 60825,
+                "increased": 124295,
+                "sum_abs": 212549
+              }
+            }
+          },
+          "pillow": "12.3.0",
+          "layout": 56,
+          "style": 43,
+          "boxes": 23,
+          "independent_box_rngs": 17,
+          "isolation": {
+            "angles": {
+              "state.base_rotation": {
+                "radians": 0.0,
+                "degrees": 0.0,
+                "max_abs_component": 0.0
+              },
+              "state.end_effector_rotation_relative": {
+                "radians": 0.0,
+                "degrees": 0.0,
+                "max_abs_component": 0.0
+              }
+            },
+            "reset_with_archive_arrays": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+            "converted_state_exact": true,
+            "flattened_physics": [
+              "float64",
+              [
+                228
+              ],
+              "7af3543e73cea4c379b676563fba583af58565116cfab7cf02400aef34d23019"
+            ],
+            "model_arrays": {
+              "geom_rgba": [
+                "float32",
+                [
+                  2675,
+                  4
+                ],
+                "d320fd1de9ee7e7ba4b8f4e58a32bd1ff500388371ccee7cb63d81813d952abc"
+              ],
+              "cam_pos": [
+                "float64",
+                [
+                  6,
+                  3
+                ],
+                "aa636d58f503146ac8bf964a810237e61e5f325ea4e4dc8c130744d35bb63ab3"
+              ],
+              "cam_quat": [
+                "float64",
+                [
+                  6,
+                  4
+                ],
+                "e3d3493f00c41ded518a1a19859c4ed34990deb441bf6cdec9d1e7abd6ae590e"
+              ],
+              "light_pos": [
+                "float64",
+                [
+                  1,
+                  3
+                ],
+                "c19c934950724b071da2e90d1a511890db1ad63aa1053c300190fa0461b3bd4b"
+              ],
+              "light_dir": [
+                "float64",
+                [
+                  1,
+                  3
+                ],
+                "f8c1c40042bebc11db6fea8902f337433d00fb05f5c74ef96e52fa110cb41fab"
+              ]
+            },
+            "renderer": {
+              "mujoco": "3.3.1",
+              "gpu_driver": "NVIDIA L40S, 620.70.10",
+              "egl_vendor": "Mesa Project",
+              "egl_version": "1.5",
+              "gl_vendor": "Mesa",
+              "gl_renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+              "gl_version": "4.5 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": 1797911156.11065,
+      "run": "1",
+      "code": 0
+    },
+    {
+      "timestamp": 1797911156.1111784,
+      "run": "2",
+      "stage": "starting"
+    },
+    {
+      "timestamp": 1797911156.1118443,
+      "run": "2",
+      "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+    },
+    {
+      "timestamp": 1797911156.1124089,
+      "run": "2",
+      "frame": {
+        "step": 0,
+        "components": {
+          "controller": "e09bf5b19fb4af47ce86a74215aa6dbfc187a7a3986746526fe7dd775a2b4b7c",
+          "history": "9074b430b32f2bb31084345c15b5b09c0177171bb239ab9bc534f86e3fb2fa55",
+          "model": "a19858b6f68b517a8d73d581e1f0fca507056b2467bc2415cdaf617c7e39c7c2",
+          "observables": "d43b4a475addca8370a1d2d4567ba03a9e3782cfddfb6711cb44431a395f8b5b",
+          "observation": "65a652f9ed226e78fa057d7ba48f75ee9e6e294c1090475dce6a8bc6fa7976b1",
+          "physics": "5623cd2cc2d9a875df7df0cf01469498b96fdeb44e88df7514277f9428dbb4dc",
+          "rng": "a8188c203a6cf4f622c7160bb52cb3bb3d0b1894d224b470e6d8c5ba2d863197",
+          "task": "37e2637259b3e175e4ba10fff129ef399746a2d408ec71091bf50913ef9551b2"
+        },
+        "source_mismatches": [
+          "reset",
+          "video.robot0_agentview_left",
+          "video.robot0_agentview_right",
+          "video.robot0_eye_in_hand"
+        ],
+        "repeat_mismatches": [
+          "task"
+        ],
+        "actual": {
+          "video.robot0_agentview_left": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "48512084bcf0a8fac800a2efb9eac87c596da68cff52fbcd296dcb07f74131c8"
+          ],
+          "video.robot0_agentview_right": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "ac97dcbc95c1f1db0e6bfabb01a18c70695c78a0568c6b10356eafd01c531fa2"
+          ],
+          "video.robot0_eye_in_hand": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "61c3dfed0a7e97a52d9bd242678b78c8005612fdb70b986e633cf79a63628c49"
+          ]
+        },
+        "task_diagnostic": {
+          "counts": {
+            "changed": 36
+          },
+          "samples": [
+            {
+              "kind": "changed",
+              "owner": [
+                "env_fields",
+                "object_cfgs"
+              ],
+              "before_type": "str",
+              "after_type": "str",
+              "path_id": "af5f57d664f4b381"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "env_fields",
+                "object_cfgs"
+              ],
+              "before_type": "str",
+              "after_type": "str",
+              "path_id": "8d32682b04087b88"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_de1fa328e941",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "085820af696db57b"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_de1fa328e941",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "7ed5f121a07b2454"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_0b15cb0ddb97",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "1958f6cf7328e968"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_0b15cb0ddb97",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "4815aa642fca4763"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_77a3da9e8d11",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "4a1a0250093035ad"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_77a3da9e8d11",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "939a578d3c1b6a80"
+            }
+          ],
+          "owners_total": 18,
+          "top_owners": [
+            [
+              [
+                "env_fields",
+                "object_cfgs"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_de1fa328e941",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_0b15cb0ddb97",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_77a3da9e8d11",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_56a0d02fe09d",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_04faf278155d",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_bf0e04145fdb",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_3350f356b951",
+                "rng"
+              ],
+              2
+            ]
+          ],
+          "same_leaf_multiset": false,
+          "omissions_added": 0,
+          "omissions_removed": 0
+        },
+        "reset": "178e73575725978c535c5ab6e961a22f02899c1d5cb9b41f42ceff62b01d605e",
+        "reset_diagnostic": {
+          "reset_with_archive_rgb": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+          "cameras": {
+            "video.robot0_agentview_left": {
+              "raw": {
+                "changed_pixels": 54331,
+                "changed_channels": 152736,
+                "max_abs": 89,
+                "above_one": 97266,
+                "increased": 147910,
+                "sum_abs": 344321
+              },
+              "cropped": {
+                "changed_pixels": 55016,
+                "changed_channels": 155864,
+                "max_abs": 65,
+                "above_one": 99294,
+                "increased": 150927,
+                "sum_abs": 331734
+              }
+            },
+            "video.robot0_agentview_right": {
+              "raw": {
+                "changed_pixels": 54683,
+                "changed_channels": 156539,
+                "max_abs": 67,
+                "above_one": 107352,
+                "increased": 152217,
+                "sum_abs": 342679
+              },
+              "cropped": {
+                "changed_pixels": 55242,
+                "changed_channels": 159048,
+                "max_abs": 57,
+                "above_one": 109036,
+                "increased": 155076,
+                "sum_abs": 330337
+              }
+            },
+            "video.robot0_eye_in_hand": {
+              "raw": {
+                "changed_pixels": 43244,
+                "changed_channels": 122685,
+                "max_abs": 76,
+                "above_one": 60438,
+                "increased": 119072,
+                "sum_abs": 215700
+              },
+              "cropped": {
+                "changed_pixels": 44932,
+                "changed_channels": 127942,
+                "max_abs": 57,
+                "above_one": 60825,
+                "increased": 124295,
+                "sum_abs": 212549
+              }
+            }
+          },
+          "pillow": "12.3.0",
+          "layout": 56,
+          "style": 43,
+          "boxes": 23,
+          "independent_box_rngs": 17,
+          "isolation": {
+            "angles": {
+              "state.base_rotation": {
+                "radians": 0.0,
+                "degrees": 0.0,
+                "max_abs_component": 0.0
+              },
+              "state.end_effector_rotation_relative": {
+                "radians": 0.0,
+                "degrees": 0.0,
+                "max_abs_component": 0.0
+              }
+            },
+            "reset_with_archive_arrays": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+            "converted_state_exact": true,
+            "flattened_physics": [
+              "float64",
+              [
+                228
+              ],
+              "7af3543e73cea4c379b676563fba583af58565116cfab7cf02400aef34d23019"
+            ],
+            "model_arrays": {
+              "geom_rgba": [
+                "float32",
+                [
+                  2675,
+                  4
+                ],
+                "d320fd1de9ee7e7ba4b8f4e58a32bd1ff500388371ccee7cb63d81813d952abc"
+              ],
+              "cam_pos": [
+                "float64",
+                [
+                  6,
+                  3
+                ],
+                "aa636d58f503146ac8bf964a810237e61e5f325ea4e4dc8c130744d35bb63ab3"
+              ],
+              "cam_quat": [
+                "float64",
+                [
+                  6,
+                  4
+                ],
+                "e3d3493f00c41ded518a1a19859c4ed34990deb441bf6cdec9d1e7abd6ae590e"
+              ],
+              "light_pos": [
+                "float64",
+                [
+                  1,
+                  3
+                ],
+                "c19c934950724b071da2e90d1a511890db1ad63aa1053c300190fa0461b3bd4b"
+              ],
+              "light_dir": [
+                "float64",
+                [
+                  1,
+                  3
+                ],
+                "f8c1c40042bebc11db6fea8902f337433d00fb05f5c74ef96e52fa110cb41fab"
+              ]
+            },
+            "renderer": {
+              "mujoco": "3.3.1",
+              "gpu_driver": "NVIDIA L40S, 620.70.10",
+              "egl_vendor": "Mesa Project",
+              "egl_version": "1.5",
+              "gl_vendor": "Mesa",
+              "gl_renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+              "gl_version": "4.5 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": 1797911156.1130612,
+      "run": "2",
+      "code": 0
+    },
+    {
+      "timestamp": 1797911156.1136515,
+      "stage": "finished"
+    },
+    {
+      "timestamp": 1797911156.1141376,
+      "stdout_bytes": 9174
+    },
+    {
+      "timestamp": 1797911157.0059419,
+      "audit": {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-QU5IaMGF4ogecwOFGzD5kT",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797911157.005821
+      }
+    }
+  ],
+  "independent_cleanup": {
+    "confirmed": true,
+    "workspace": "vu-31241",
+    "environment": "main",
+    "app_id": "ap-QU5IaMGF4ogecwOFGzD5kT",
+    "app_stopped": true,
+    "active_containers": 0,
+    "active_sandboxes": 0,
+    "sandbox_backend": "V1",
+    "audited_at": 1797911163.194365
+  },
+  "billed_usd": null,
+  "source_sha256": {
+    "tools/dev1150_worker.py": "6e4d0e53e64370015737710899e4efbe011c0f7f001e0148ae518a23797470e6",
+    "coppertop/mechanism_robocasa.py": "7652bfab3f05777293b2d9c30d0ff0e5ecfca6ab7093cd27b584c28036a7320a",
+    "coppertop/task_trace.py": "a94248b75488e6c0a5f07e91d97e06bfa6ff129612cc8587a9eba68c51a14ed6"
+  },
+  "resources": {
+    "gpu": "L40S",
+    "cpu": 4,
+    "memory_mib": 65536,
+    "timeout_seconds": 600,
+    "network_blocked": true
+  },
+  "previous_receipt": "live-cameras.json",
+  "camera_totals": {
+    "raw": {
+      "changed_pixels": 152258,
+      "changed_channels": 431960,
+      "above_one": 265056,
+      "increased": 419199,
+      "sum_abs": 902700,
+      "max_abs": 89
+    },
+    "cropped": {
+      "changed_pixels": 155190,
+      "changed_channels": 442854,
+      "above_one": 269155,
+      "increased": 430298,
+      "sum_abs": 874620,
+      "max_abs": 65
+    }
+  }
+}
