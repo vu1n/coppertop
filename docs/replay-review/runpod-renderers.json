@@ -1,0 +1,1534 @@
+{
+  "scope": "CoffeeSetupMug DEV1150 reset only",
+  "verified_pair": true,
+  "controls_executed": 0,
+  "policy_calls": 0,
+  "reference": "mechanism-3ae4005ef2000970",
+  "expected_reset": {
+    "step": 0,
+    "time_ns": 0,
+    "flags": [
+      false,
+      false,
+      false
+    ],
+    "arrays": {
+      "state.base_position": [
+        "float32",
+        [
+          3
+        ],
+        "17b2032d0f0c09f8566a8cef720706d5bfefede5d6f71ecd1c81b106c4934cef"
+      ],
+      "state.base_rotation": [
+        "float32",
+        [
+          4
+        ],
+        "16516fa9aa61f3c7dca1bf865d504725e4da617525914e972ee421d19c2e6588"
+      ],
+      "state.end_effector_position_relative": [
+        "float32",
+        [
+          3
+        ],
+        "ff153769e0df5512119a3af234feb4cd7957b96bb56f6e9b7ca6d6986f1bddfa"
+      ],
+      "state.end_effector_rotation_relative": [
+        "float32",
+        [
+          4
+        ],
+        "1564ae57a3c2bae65a4987dc199922154b86df7418870bd1eca3be9f5ddf9abf"
+      ],
+      "state.gripper_qpos": [
+        "float32",
+        [
+          2
+        ],
+        "807d7488cce3e52b09d7d447f2dcf38402abefcaa1648d3c22ea442d08b644ae"
+      ],
+      "video.robot0_agentview_left": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "16e8cf30342a9cae8daf401e52842493ad6b42dea080c492a685c90b47310c29"
+      ],
+      "video.robot0_agentview_right": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "42dff0acc56dd20422fdb459c08e265d230cb2aa5bd911d00b5c4cf12ff77bbe"
+      ],
+      "video.robot0_eye_in_hand": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "ff9f583e7edb210da22ef3ec0a7a6969d1cba7b30c37dd9d938f0b381e28632e"
+      ]
+    },
+    "instruction": "0fd4c8c9fc01e7eef776603b9946d6919c20bc955b11aa98d1fe85b765565f95",
+    "reset": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69"
+  },
+  "first_attempt_events": [
+    {
+      "timestamp": 1797913886.9252517,
+      "name": "ct-pair-62d2c1367fe092",
+      "bound": 1.89885,
+      "quote": 1.09,
+      "rates": {
+        "cpu_hour_cost_windows_sandbox": "0.212850",
+        "egress_gib_cost": "0.04000",
+        "mem_gib_hour_cost_sandbox": "0.024000",
+        "mem_gib_hour_cost_windows_sandbox": "0.024000",
+        "gpu_hour_cost_l40s": "1.99000",
+        "cpu_hour_cost_sandbox": "0.141900"
+      },
+      "source_image": "im-uMab88d0cwA6MALkcTf5VW",
+      "packet": "9fbde1e8ddf9e454d85b7aa9e6c882dbe55724d822fba371675f44a3b766ad29"
+    },
+    {
+      "timestamp": 1797913887.4344056,
+      "app": "ap-nBaaZ4zClWXwZx6frSAS7r"
+    },
+    {
+      "timestamp": 1797913887.9421916,
+      "sandbox": "sb-e9dsOZHquMnv6CiX3h3O0e"
+    },
+    {
+      "timestamp": 1797913888.5264373,
+      "tls_tunnel": true
+    },
+    {
+      "timestamp": 1797913896.676943,
+      "source": {
+        "stage": "packing"
+      }
+    },
+    {
+      "timestamp": 1797913943.6731465,
+      "error": "RuntimeError",
+      "status": "",
+      "line": 152
+    },
+    {
+      "timestamp": 1797913944.5664105,
+      "audit": {
+        "confirmed": false,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-nBaaZ4zClWXwZx6frSAS7r",
+        "app_stopped": false,
+        "active_containers": 1,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797913944.5662618
+      }
+    },
+    {
+      "timestamp": 1797913949.1776097,
+      "audit": {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-nBaaZ4zClWXwZx6frSAS7r",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797913949.1772535
+      }
+    },
+    {
+      "timestamp": 1797913967.5495632,
+      "name": "ct-pair-702e5fa2b80114",
+      "bound": 1.94885,
+      "quote": 1.09,
+      "rates": {
+        "gpu_hour_cost_l40s": "1.99000",
+        "cpu_hour_cost_sandbox": "0.141900",
+        "cpu_hour_cost_windows_sandbox": "0.212850",
+        "mem_gib_hour_cost_windows_sandbox": "0.024000",
+        "egress_gib_cost": "0.04000",
+        "mem_gib_hour_cost_sandbox": "0.024000"
+      },
+      "source_image": "im-uMab88d0cwA6MALkcTf5VW",
+      "packet": "9fbde1e8ddf9e454d85b7aa9e6c882dbe55724d822fba371675f44a3b766ad29"
+    },
+    {
+      "timestamp": 1797913967.754997,
+      "app": "ap-Z2C0SHf8cWTk6QqijfQRsK"
+    },
+    {
+      "timestamp": 1797913968.2495773,
+      "sandbox": "sb-FHTRtr0o8ME3uqoksEyQsK"
+    },
+    {
+      "timestamp": 1797913968.527226,
+      "tls_tunnel": true
+    },
+    {
+      "timestamp": 1797913976.0939913,
+      "source": {
+        "stage": "packing"
+      }
+    },
+    {
+      "timestamp": 1797914465.262729,
+      "source": {
+        "stage": "ready",
+        "size": 13459124064,
+        "sha256": "5b2d9e820b23692443e73b319116de366e2827b72bd76aedbbf03e9c35b3576d",
+        "segment": 33554432
+      }
+    },
+    {
+      "timestamp": 1797914467.9517894,
+      "pod": "x0v6opwfxgpkk6",
+      "hourly": 1.09,
+      "status": "RUNNING",
+      "stop": "2026-12-22T05:07:06Z",
+      "image": "python@sha256:139b4d7d7a59d354cc889099e972f4b3e1652b71ee03209024e74c76660d8ac7"
+    },
+    {
+      "timestamp": 1797914478.5573337,
+      "target": {
+        "stage": "packages"
+      }
+    },
+    {
+      "timestamp": 1797914538.3346863,
+      "target": {
+        "stage": "hardware",
+        "probe": {
+          "verified": true,
+          "driver": "NVIDIA L40S, 595.112.07",
+          "devices": 1,
+          "egl_vendor": "NVIDIA",
+          "egl_version": "1.5",
+          "gl_vendor": "NVIDIA Corporation",
+          "gl_renderer": "NVIDIA L40S/PCIe/SSE2",
+          "gl_version": "4.6.0 NVIDIA 595.112.07",
+          "pixels_verified": 16
+        }
+      }
+    },
+    {
+      "timestamp": 1797914538.334985,
+      "target": {
+        "stage": "transfer"
+      }
+    },
+    {
+      "timestamp": 1797914538.3350585,
+      "target": {
+        "stage": "transfer",
+        "segment": 0,
+        "total": 402
+      }
+    },
+    {
+      "timestamp": 1797914548.3908315,
+      "target": {
+        "stage": "transfer",
+        "segment": 128,
+        "total": 402
+      }
+    },
+    {
+      "timestamp": 1797914568.3817992,
+      "target": {
+        "stage": "transfer",
+        "segment": 256,
+        "total": 402
+      }
+    },
+    {
+      "timestamp": 1797914578.3954713,
+      "target": {
+        "stage": "transfer",
+        "segment": 384,
+        "total": 402
+      }
+    },
+    {
+      "timestamp": 1797914597.1823747,
+      "target": {
+        "stage": "verify",
+        "sha256": "5b2d9e820b23692443e73b319116de366e2827b72bd76aedbbf03e9c35b3576d"
+      }
+    },
+    {
+      "timestamp": 1797914800.9420145,
+      "target": {
+        "stage": "simulator"
+      }
+    },
+    {
+      "timestamp": 1797914844.4292598,
+      "target": {
+        "done": true,
+        "code": 1,
+        "parts": 2,
+        "sha256": "89c9544db9346690490b2b9019457d892257f0f7dd46e78df30ffed7f4cc111c"
+      }
+    },
+    {
+      "timestamp": 1797914844.4297662,
+      "records": [
+        {
+          "vendor": "mesa",
+          "library": "libEGL_mesa.so.0",
+          "status": "loaded"
+        },
+        {
+          "nvidia_egl_files": [
+            "/usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.0",
+            "/usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.595.112.07"
+          ]
+        },
+        {
+          "vendor": "nvidia",
+          "library": "libEGL_nvidia.so.0",
+          "status": "loaded"
+        },
+        {
+          "stage": "prepared",
+          "payload": "a14a79e37aea8aa151e1cfb8bd8cf05ed391bb6d782aad699110f0e9fc48d9ad"
+        },
+        {
+          "run": "1",
+          "stage": "starting",
+          "requested": "mesa"
+        },
+        {
+          "run": "1",
+          "diagnostic": "DIAG_ERROR [\"ImportError\", [[\"base.py\", \"reset\", 314], [\"kitchen.py\", \"_reset_internal\", 1099], [\"robot_env.py\", \"_reset_internal\", 524], [\"base.py\", \"_reset_internal\", 380], [\"binding_utils.py\", \"__init__\", 218], [\"binding_utils.py\", \"__init__\", 83], [\"egl_context.py\", \"__init__\", 123]]]"
+        },
+        {
+          "run": "1",
+          "code": 1
+        }
+      ]
+    },
+    {
+      "timestamp": 1797914844.4298694,
+      "worker": {
+        "vendor": "mesa",
+        "library": "libEGL_mesa.so.0",
+        "status": "loaded"
+      }
+    },
+    {
+      "timestamp": 1797914844.4298978,
+      "worker": {
+        "nvidia_egl_files": [
+          "/usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.0",
+          "/usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.595.112.07"
+        ]
+      }
+    },
+    {
+      "timestamp": 1797914844.429919,
+      "worker": {
+        "vendor": "nvidia",
+        "library": "libEGL_nvidia.so.0",
+        "status": "loaded"
+      }
+    },
+    {
+      "timestamp": 1797914844.4299383,
+      "worker": {
+        "stage": "prepared",
+        "payload": "a14a79e37aea8aa151e1cfb8bd8cf05ed391bb6d782aad699110f0e9fc48d9ad"
+      }
+    },
+    {
+      "timestamp": 1797914844.4299564,
+      "worker": {
+        "run": "1",
+        "stage": "starting",
+        "requested": "mesa"
+      }
+    },
+    {
+      "timestamp": 1797914844.4299881,
+      "worker": {
+        "run": "1",
+        "diagnostic": "DIAG_ERROR [\"ImportError\", [[\"base.py\", \"reset\", 314], [\"kitchen.py\", \"_reset_internal\", 1099], [\"robot_env.py\", \"_reset_internal\", 524], [\"base.py\", \"_reset_internal\", 380], [\"binding_utils.py\", \"__init__\", 218], [\"binding_utils.py\", \"__init__\", 83], [\"egl_context.py\", \"__init__\", 123]]]"
+      }
+    },
+    {
+      "timestamp": 1797914844.4300091,
+      "worker": {
+        "run": "1",
+        "code": 1
+      }
+    },
+    {
+      "timestamp": 1797914848.1731834,
+      "confirmed_absent": true
+    },
+    {
+      "timestamp": 1797914849.1603506,
+      "audit": {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-Z2C0SHf8cWTk6QqijfQRsK",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797914849.1601427
+      }
+    }
+  ],
+  "events": [
+    {
+      "timestamp": 1797914928.3720613,
+      "name": "ct-pair-413861712a489e",
+      "bound": 1.9697300000000002,
+      "quote": 1.09,
+      "rates": {
+        "egress_gib_cost": "0.04000",
+        "mem_gib_hour_cost_sandbox": "0.024000",
+        "cpu_hour_cost_windows_sandbox": "0.212850",
+        "mem_gib_hour_cost_windows_sandbox": "0.024000",
+        "gpu_hour_cost_l40s": "1.99000",
+        "cpu_hour_cost_sandbox": "0.141900"
+      },
+      "source_image": "im-uMab88d0cwA6MALkcTf5VW",
+      "packet": "88fcb3aec8cb2f42e24403c4a49c7a74a8277c7dff187481f72e6402ca5f3a23"
+    },
+    {
+      "timestamp": 1797914928.5816112,
+      "app": "ap-lNFuxyI3nWB1TDqJA4fLBQ"
+    },
+    {
+      "timestamp": 1797914929.0503936,
+      "sandbox": "sb-4oiDeofWlrYxA4jfbPTPXf"
+    },
+    {
+      "timestamp": 1797914929.4615717,
+      "tls_tunnel": true
+    },
+    {
+      "timestamp": 1797914935.305918,
+      "source": {
+        "stage": "packing"
+      }
+    },
+    {
+      "timestamp": 1797915421.2499144,
+      "source": {
+        "stage": "ready",
+        "size": 13459125220,
+        "sha256": "9bdc9bf3e6ceca7f6c830c3ffc1c7199de10cfc60cb26b40ca760d77286ddbd5",
+        "segment": 33554432
+      }
+    },
+    {
+      "timestamp": 1797915422.3101432,
+      "error": "AssertionError",
+      "status": "",
+      "line": 157
+    },
+    {
+      "timestamp": 1797915423.65677,
+      "audit": {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-lNFuxyI3nWB1TDqJA4fLBQ",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797915423.6565917
+      }
+    },
+    {
+      "timestamp": 1797915453.1019917,
+      "error": "AssertionError",
+      "status": "",
+      "line": 149
+    },
+    {
+      "timestamp": 1797915495.8588812,
+      "name": "ct-pair-3e19cf6c9a4675",
+      "bound": 1.9897300000000002,
+      "quote": 1.09,
+      "rates": {
+        "egress_gib_cost": "0.04000",
+        "mem_gib_hour_cost_windows_sandbox": "0.024000",
+        "cpu_hour_cost_windows_sandbox": "0.212850",
+        "cpu_hour_cost_sandbox": "0.141900",
+        "mem_gib_hour_cost_sandbox": "0.024000",
+        "gpu_hour_cost_l40s": "1.99000"
+      },
+      "source_image": "im-uMab88d0cwA6MALkcTf5VW",
+      "packet": "88fcb3aec8cb2f42e24403c4a49c7a74a8277c7dff187481f72e6402ca5f3a23"
+    },
+    {
+      "timestamp": 1797915496.0664856,
+      "app": "ap-8q5t75nIRmapVVOS2TBBTk"
+    },
+    {
+      "timestamp": 1797915496.4984426,
+      "sandbox": "sb-oHRFSUhAccTqxvD908V2uo"
+    },
+    {
+      "timestamp": 1797915496.9074967,
+      "tls_tunnel": true
+    },
+    {
+      "timestamp": 1797915502.0750659,
+      "source": {
+        "stage": "packing"
+      }
+    },
+    {
+      "timestamp": 1797916001.348024,
+      "source": {
+        "stage": "ready",
+        "size": 13459125239,
+        "sha256": "c84f2b78fd19bb5b190948bc519bb5bb0bfca3ec49d78a7b4f0dea72d0a79cb6",
+        "segment": 33554432
+      }
+    },
+    {
+      "timestamp": 1797916003.779039,
+      "pod": "ktuuncc0kv4z0w",
+      "hourly": 1.09,
+      "status": "RUNNING",
+      "stop": "2026-12-22T05:22:42Z",
+      "image": "python@sha256:139b4d7d7a59d354cc889099e972f4b3e1652b71ee03209024e74c76660d8ac7"
+    },
+    {
+      "timestamp": 1797916014.415983,
+      "target": {
+        "stage": "packages"
+      }
+    },
+    {
+      "timestamp": 1797916037.5656147,
+      "target": {
+        "stage": "hardware",
+        "probe": {
+          "verified": true,
+          "driver": "NVIDIA L40S, 595.112.07",
+          "devices": 1,
+          "egl_vendor": "NVIDIA",
+          "egl_version": "1.5",
+          "gl_vendor": "NVIDIA Corporation",
+          "gl_renderer": "NVIDIA L40S/PCIe/SSE2",
+          "gl_version": "4.6.0 NVIDIA 595.112.07",
+          "pixels_verified": 16
+        }
+      }
+    },
+    {
+      "timestamp": 1797916037.5657415,
+      "target": {
+        "stage": "transfer"
+      }
+    },
+    {
+      "timestamp": 1797916037.566354,
+      "target": {
+        "stage": "transfer",
+        "segment": 0,
+        "total": 402
+      }
+    },
+    {
+      "timestamp": 1797916091.7944863,
+      "target": {
+        "stage": "transfer",
+        "segment": 128,
+        "total": 402
+      }
+    },
+    {
+      "timestamp": 1797916150.7599676,
+      "target": {
+        "stage": "transfer",
+        "segment": 256,
+        "total": 402
+      }
+    },
+    {
+      "timestamp": 1797916207.30924,
+      "target": {
+        "stage": "transfer",
+        "segment": 384,
+        "total": 402
+      }
+    },
+    {
+      "timestamp": 1797916230.76266,
+      "target": {
+        "stage": "verify",
+        "sha256": "c84f2b78fd19bb5b190948bc519bb5bb0bfca3ec49d78a7b4f0dea72d0a79cb6"
+      }
+    },
+    {
+      "timestamp": 1797916384.5423925,
+      "target": {
+        "stage": "simulator"
+      }
+    },
+    {
+      "timestamp": 1797916462.8996441,
+      "target": {
+        "done": true,
+        "code": 0,
+        "parts": 8,
+        "sha256": "e7d8847dcc61019bfb134e6c0b4910cf1e99726e91d10a332e4e0a30022e03b2"
+      }
+    },
+    {
+      "timestamp": 1797916462.9004765,
+      "records": [
+        {
+          "vendor": "mesa",
+          "library": "libEGL_mesa.so.0",
+          "status": "loaded"
+        },
+        {
+          "nvidia_egl_files": [
+            "/usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.0",
+            "/usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.595.112.07"
+          ]
+        },
+        {
+          "vendor": "nvidia",
+          "library": "libEGL_nvidia.so.0",
+          "status": "loaded"
+        },
+        {
+          "stage": "prepared",
+          "payload": "2213948f669f12375658ec584748f0375a7df02469f86de07770ef7aff312903"
+        },
+        {
+          "run": "1",
+          "stage": "starting",
+          "requested": "mesa",
+          "api": "osmesa"
+        },
+        {
+          "run": "1",
+          "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+        },
+        {
+          "run": "1",
+          "frame": {
+            "step": 0,
+            "components": {
+              "controller": "e09bf5b19fb4af47ce86a74215aa6dbfc187a7a3986746526fe7dd775a2b4b7c",
+              "history": "9074b430b32f2bb31084345c15b5b09c0177171bb239ab9bc534f86e3fb2fa55",
+              "model": "a19858b6f68b517a8d73d581e1f0fca507056b2467bc2415cdaf617c7e39c7c2",
+              "observables": "d43b4a475addca8370a1d2d4567ba03a9e3782cfddfb6711cb44431a395f8b5b",
+              "observation": "65a652f9ed226e78fa057d7ba48f75ee9e6e294c1090475dce6a8bc6fa7976b1",
+              "physics": "5623cd2cc2d9a875df7df0cf01469498b96fdeb44e88df7514277f9428dbb4dc",
+              "rng": "a8188c203a6cf4f622c7160bb52cb3bb3d0b1894d224b470e6d8c5ba2d863197",
+              "task": "7bf370099efabd25e72e9d630962aba11bd9eef0a6478ec0d6123bc570e65693"
+            },
+            "source_mismatches": [
+              "reset",
+              "video.robot0_agentview_left",
+              "video.robot0_agentview_right",
+              "video.robot0_eye_in_hand"
+            ],
+            "repeat_mismatches": [],
+            "actual": {
+              "video.robot0_agentview_left": [
+                "uint8",
+                [
+                  256,
+                  256,
+                  3
+                ],
+                "48512084bcf0a8fac800a2efb9eac87c596da68cff52fbcd296dcb07f74131c8"
+              ],
+              "video.robot0_agentview_right": [
+                "uint8",
+                [
+                  256,
+                  256,
+                  3
+                ],
+                "ac97dcbc95c1f1db0e6bfabb01a18c70695c78a0568c6b10356eafd01c531fa2"
+              ],
+              "video.robot0_eye_in_hand": [
+                "uint8",
+                [
+                  256,
+                  256,
+                  3
+                ],
+                "61c3dfed0a7e97a52d9bd242678b78c8005612fdb70b986e633cf79a63628c49"
+              ]
+            },
+            "reset": "178e73575725978c535c5ab6e961a22f02899c1d5cb9b41f42ceff62b01d605e",
+            "reset_diagnostic": {
+              "reset_with_archive_rgb": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+              "cameras": {
+                "video.robot0_agentview_left": {
+                  "raw": {
+                    "changed_pixels": 54331,
+                    "changed_channels": 152736,
+                    "max_abs": 89,
+                    "above_one": 97266,
+                    "increased": 147910,
+                    "sum_abs": 344321
+                  },
+                  "cropped": {
+                    "changed_pixels": 55016,
+                    "changed_channels": 155864,
+                    "max_abs": 65,
+                    "above_one": 99294,
+                    "increased": 150927,
+                    "sum_abs": 331734
+                  }
+                },
+                "video.robot0_agentview_right": {
+                  "raw": {
+                    "changed_pixels": 54683,
+                    "changed_channels": 156539,
+                    "max_abs": 67,
+                    "above_one": 107352,
+                    "increased": 152217,
+                    "sum_abs": 342679
+                  },
+                  "cropped": {
+                    "changed_pixels": 55242,
+                    "changed_channels": 159048,
+                    "max_abs": 57,
+                    "above_one": 109036,
+                    "increased": 155076,
+                    "sum_abs": 330337
+                  }
+                },
+                "video.robot0_eye_in_hand": {
+                  "raw": {
+                    "changed_pixels": 43244,
+                    "changed_channels": 122685,
+                    "max_abs": 76,
+                    "above_one": 60438,
+                    "increased": 119072,
+                    "sum_abs": 215700
+                  },
+                  "cropped": {
+                    "changed_pixels": 44932,
+                    "changed_channels": 127942,
+                    "max_abs": 57,
+                    "above_one": 60825,
+                    "increased": 124295,
+                    "sum_abs": 212549
+                  }
+                }
+              },
+              "pillow": "12.3.0",
+              "layout": 56,
+              "style": 43,
+              "boxes": 23,
+              "independent_box_rngs": 17,
+              "isolation": {
+                "angles": {
+                  "state.base_rotation": {
+                    "radians": 0.0,
+                    "degrees": 0.0,
+                    "max_abs_component": 0.0
+                  },
+                  "state.end_effector_rotation_relative": {
+                    "radians": 0.0,
+                    "degrees": 0.0,
+                    "max_abs_component": 0.0
+                  }
+                },
+                "reset_with_archive_arrays": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+                "converted_state_exact": true,
+                "flattened_physics": [
+                  "float64",
+                  [
+                    228
+                  ],
+                  "7af3543e73cea4c379b676563fba583af58565116cfab7cf02400aef34d23019"
+                ],
+                "model_arrays": {
+                  "geom_rgba": [
+                    "float32",
+                    [
+                      2675,
+                      4
+                    ],
+                    "d320fd1de9ee7e7ba4b8f4e58a32bd1ff500388371ccee7cb63d81813d952abc"
+                  ],
+                  "cam_pos": [
+                    "float64",
+                    [
+                      6,
+                      3
+                    ],
+                    "aa636d58f503146ac8bf964a810237e61e5f325ea4e4dc8c130744d35bb63ab3"
+                  ],
+                  "cam_quat": [
+                    "float64",
+                    [
+                      6,
+                      4
+                    ],
+                    "e3d3493f00c41ded518a1a19859c4ed34990deb441bf6cdec9d1e7abd6ae590e"
+                  ],
+                  "light_pos": [
+                    "float64",
+                    [
+                      1,
+                      3
+                    ],
+                    "c19c934950724b071da2e90d1a511890db1ad63aa1053c300190fa0461b3bd4b"
+                  ],
+                  "light_dir": [
+                    "float64",
+                    [
+                      1,
+                      3
+                    ],
+                    "f8c1c40042bebc11db6fea8902f337433d00fb05f5c74ef96e52fa110cb41fab"
+                  ]
+                },
+                "renderer": {
+                  "mujoco": "3.3.1",
+                  "gpu_driver": "NVIDIA L40S, 595.112.07",
+                  "context_api": "osmesa",
+                  "gl_vendor": "Mesa/X.org",
+                  "gl_renderer": "llvmpipe (LLVM 15.0.6, 256 bits)",
+                  "gl_version": "4.5 (Compatibility Profile) Mesa 22.3.6"
+                }
+              }
+            }
+          }
+        },
+        {
+          "run": "1",
+          "code": 0
+        },
+        {
+          "run": "2",
+          "stage": "starting",
+          "requested": "nvidia",
+          "api": "egl"
+        },
+        {
+          "run": "2",
+          "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+        },
+        {
+          "run": "2",
+          "frame": {
+            "step": 0,
+            "components": {
+              "controller": "e09bf5b19fb4af47ce86a74215aa6dbfc187a7a3986746526fe7dd775a2b4b7c",
+              "history": "5ca3d0a51cb7cdcf8e67eefee5fb53aae6d9f44db3b37e7d42674d474ada6396",
+              "model": "a19858b6f68b517a8d73d581e1f0fca507056b2467bc2415cdaf617c7e39c7c2",
+              "observables": "e15294677783620afd57a2dd5decb87b2b99787af23b49a908b4b04607c0863c",
+              "observation": "827208e4cb24519d97158b8f421478dc352b58dcc5b8a0fccde98b8e0654a76a",
+              "physics": "5623cd2cc2d9a875df7df0cf01469498b96fdeb44e88df7514277f9428dbb4dc",
+              "rng": "a8188c203a6cf4f622c7160bb52cb3bb3d0b1894d224b470e6d8c5ba2d863197",
+              "task": "3911388234b70e14ae0325d7797d9a74ff33b5507a6d262709c2b3ec24f51721"
+            },
+            "source_mismatches": [
+              "reset",
+              "video.robot0_agentview_left"
+            ],
+            "repeat_mismatches": [
+              "history",
+              "observables",
+              "observation",
+              "task"
+            ],
+            "actual": {
+              "video.robot0_agentview_left": [
+                "uint8",
+                [
+                  256,
+                  256,
+                  3
+                ],
+                "64c893526cb7c91f8edd832f98a0f75afa72231c722d08b7c602d27b849be544"
+              ]
+            },
+            "task_diagnostic": {
+              "counts": {
+                "changed": 40
+              },
+              "samples": [
+                {
+                  "kind": "changed",
+                  "owner": [
+                    "env_fields",
+                    "_obs_cache"
+                  ],
+                  "before_type": "str",
+                  "after_type": "str",
+                  "path_id": "7f8ce7affb83a6a3"
+                },
+                {
+                  "kind": "changed",
+                  "owner": [
+                    "env_fields",
+                    "_obs_cache"
+                  ],
+                  "before_type": "str",
+                  "after_type": "str",
+                  "path_id": "97f61d7206ba66b1"
+                },
+                {
+                  "kind": "changed",
+                  "owner": [
+                    "env_fields",
+                    "_obs_cache"
+                  ],
+                  "before_type": "str",
+                  "after_type": "str",
+                  "path_id": "86b6fa817f5c070d"
+                },
+                {
+                  "kind": "changed",
+                  "owner": [
+                    "env_fields",
+                    "_observables"
+                  ],
+                  "before_type": "str",
+                  "after_type": "str",
+                  "path_id": "26539a70db1aad1c"
+                },
+                {
+                  "kind": "changed",
+                  "owner": [
+                    "env_fields",
+                    "_observables"
+                  ],
+                  "before_type": "str",
+                  "after_type": "str",
+                  "path_id": "cfc073f4bdd22e91"
+                },
+                {
+                  "kind": "changed",
+                  "owner": [
+                    "env_fields",
+                    "_observables"
+                  ],
+                  "before_type": "str",
+                  "after_type": "str",
+                  "path_id": "037fbb08962696b6"
+                },
+                {
+                  "kind": "changed",
+                  "owner": [
+                    "fixtures",
+                    "fixture_de1fa328e941",
+                    "rng"
+                  ],
+                  "before_type": "int",
+                  "after_type": "int",
+                  "path_id": "085820af696db57b"
+                },
+                {
+                  "kind": "changed",
+                  "owner": [
+                    "fixtures",
+                    "fixture_de1fa328e941",
+                    "rng"
+                  ],
+                  "before_type": "int",
+                  "after_type": "int",
+                  "path_id": "7ed5f121a07b2454"
+                }
+              ],
+              "owners_total": 19,
+              "top_owners": [
+                [
+                  [
+                    "env_fields",
+                    "_obs_cache"
+                  ],
+                  3
+                ],
+                [
+                  [
+                    "env_fields",
+                    "_observables"
+                  ],
+                  3
+                ],
+                [
+                  [
+                    "fixtures",
+                    "fixture_de1fa328e941",
+                    "rng"
+                  ],
+                  2
+                ],
+                [
+                  [
+                    "fixtures",
+                    "fixture_0b15cb0ddb97",
+                    "rng"
+                  ],
+                  2
+                ],
+                [
+                  [
+                    "fixtures",
+                    "fixture_77a3da9e8d11",
+                    "rng"
+                  ],
+                  2
+                ],
+                [
+                  [
+                    "fixtures",
+                    "fixture_56a0d02fe09d",
+                    "rng"
+                  ],
+                  2
+                ],
+                [
+                  [
+                    "fixtures",
+                    "fixture_04faf278155d",
+                    "rng"
+                  ],
+                  2
+                ],
+                [
+                  [
+                    "fixtures",
+                    "fixture_bf0e04145fdb",
+                    "rng"
+                  ],
+                  2
+                ]
+              ],
+              "same_leaf_multiset": false,
+              "omissions_added": 0,
+              "omissions_removed": 0
+            },
+            "reset": "f38b31317ab43e4df420fb465bcebf9b2ff1d2415ead1cfd24904e69a3b32d21",
+            "reset_diagnostic": {
+              "reset_with_archive_rgb": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+              "cameras": {
+                "video.robot0_agentview_left": {
+                  "raw": {
+                    "changed_pixels": 1,
+                    "changed_channels": 1,
+                    "max_abs": 1,
+                    "above_one": 0,
+                    "increased": 0,
+                    "sum_abs": 1
+                  },
+                  "cropped": {
+                    "changed_pixels": 0,
+                    "changed_channels": 0,
+                    "max_abs": 0,
+                    "above_one": 0,
+                    "increased": 0,
+                    "sum_abs": 0
+                  }
+                },
+                "video.robot0_agentview_right": {
+                  "raw": {
+                    "changed_pixels": 0,
+                    "changed_channels": 0,
+                    "max_abs": 0,
+                    "above_one": 0,
+                    "increased": 0,
+                    "sum_abs": 0
+                  },
+                  "cropped": {
+                    "changed_pixels": 0,
+                    "changed_channels": 0,
+                    "max_abs": 0,
+                    "above_one": 0,
+                    "increased": 0,
+                    "sum_abs": 0
+                  }
+                },
+                "video.robot0_eye_in_hand": {
+                  "raw": {
+                    "changed_pixels": 0,
+                    "changed_channels": 0,
+                    "max_abs": 0,
+                    "above_one": 0,
+                    "increased": 0,
+                    "sum_abs": 0
+                  },
+                  "cropped": {
+                    "changed_pixels": 0,
+                    "changed_channels": 0,
+                    "max_abs": 0,
+                    "above_one": 0,
+                    "increased": 0,
+                    "sum_abs": 0
+                  }
+                }
+              },
+              "pillow": "12.3.0",
+              "layout": 56,
+              "style": 43,
+              "boxes": 23,
+              "independent_box_rngs": 17,
+              "isolation": {
+                "angles": {
+                  "state.base_rotation": {
+                    "radians": 0.0,
+                    "degrees": 0.0,
+                    "max_abs_component": 0.0
+                  },
+                  "state.end_effector_rotation_relative": {
+                    "radians": 0.0,
+                    "degrees": 0.0,
+                    "max_abs_component": 0.0
+                  }
+                },
+                "reset_with_archive_arrays": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69",
+                "converted_state_exact": true,
+                "flattened_physics": [
+                  "float64",
+                  [
+                    228
+                  ],
+                  "7af3543e73cea4c379b676563fba583af58565116cfab7cf02400aef34d23019"
+                ],
+                "model_arrays": {
+                  "geom_rgba": [
+                    "float32",
+                    [
+                      2675,
+                      4
+                    ],
+                    "d320fd1de9ee7e7ba4b8f4e58a32bd1ff500388371ccee7cb63d81813d952abc"
+                  ],
+                  "cam_pos": [
+                    "float64",
+                    [
+                      6,
+                      3
+                    ],
+                    "aa636d58f503146ac8bf964a810237e61e5f325ea4e4dc8c130744d35bb63ab3"
+                  ],
+                  "cam_quat": [
+                    "float64",
+                    [
+                      6,
+                      4
+                    ],
+                    "e3d3493f00c41ded518a1a19859c4ed34990deb441bf6cdec9d1e7abd6ae590e"
+                  ],
+                  "light_pos": [
+                    "float64",
+                    [
+                      1,
+                      3
+                    ],
+                    "c19c934950724b071da2e90d1a511890db1ad63aa1053c300190fa0461b3bd4b"
+                  ],
+                  "light_dir": [
+                    "float64",
+                    [
+                      1,
+                      3
+                    ],
+                    "f8c1c40042bebc11db6fea8902f337433d00fb05f5c74ef96e52fa110cb41fab"
+                  ]
+                },
+                "renderer": {
+                  "mujoco": "3.3.1",
+                  "gpu_driver": "NVIDIA L40S, 595.112.07",
+                  "context_api": "egl",
+                  "egl_vendor": "NVIDIA",
+                  "egl_version": "1.5",
+                  "gl_vendor": "NVIDIA Corporation",
+                  "gl_renderer": "NVIDIA L40S/PCIe/SSE2",
+                  "gl_version": "4.6.0 NVIDIA 595.112.07"
+                }
+              }
+            },
+            "renderer_pair": {
+              "checks": {
+                "llvmpipe": true,
+                "nvidia": true,
+                "physics": true,
+                "model": true,
+                "controller": true,
+                "rng": true,
+                "flattened_physics": true,
+                "model_arrays": true,
+                "state": true
+              },
+              "verified": true,
+              "cameras": {
+                "video.robot0_agentview_left": {
+                  "raw": {
+                    "changed_pixels": 54331,
+                    "changed_channels": 152736,
+                    "max_abs": 89,
+                    "above_one": 97267,
+                    "increased": 4826,
+                    "sum_abs": 344322
+                  },
+                  "cropped": {
+                    "changed_pixels": 55016,
+                    "changed_channels": 155864,
+                    "max_abs": 65,
+                    "above_one": 99294,
+                    "increased": 4937,
+                    "sum_abs": 331734
+                  }
+                },
+                "video.robot0_agentview_right": {
+                  "raw": {
+                    "changed_pixels": 54683,
+                    "changed_channels": 156539,
+                    "max_abs": 67,
+                    "above_one": 107352,
+                    "increased": 4322,
+                    "sum_abs": 342679
+                  },
+                  "cropped": {
+                    "changed_pixels": 55242,
+                    "changed_channels": 159048,
+                    "max_abs": 57,
+                    "above_one": 109036,
+                    "increased": 3972,
+                    "sum_abs": 330337
+                  }
+                },
+                "video.robot0_eye_in_hand": {
+                  "raw": {
+                    "changed_pixels": 43244,
+                    "changed_channels": 122685,
+                    "max_abs": 76,
+                    "above_one": 60438,
+                    "increased": 3613,
+                    "sum_abs": 215700
+                  },
+                  "cropped": {
+                    "changed_pixels": 44932,
+                    "changed_channels": 127942,
+                    "max_abs": 57,
+                    "above_one": 60825,
+                    "increased": 3647,
+                    "sum_abs": 212549
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "run": "2",
+          "code": 0
+        },
+        {
+          "stage": "finished"
+        }
+      ]
+    },
+    {
+      "timestamp": 1797916462.9009228,
+      "worker": {
+        "vendor": "mesa",
+        "library": "libEGL_mesa.so.0",
+        "status": "loaded"
+      }
+    },
+    {
+      "timestamp": 1797916462.9009757,
+      "worker": {
+        "nvidia_egl_files": [
+          "/usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.0",
+          "/usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.595.112.07"
+        ]
+      }
+    },
+    {
+      "timestamp": 1797916462.9009993,
+      "worker": {
+        "vendor": "nvidia",
+        "library": "libEGL_nvidia.so.0",
+        "status": "loaded"
+      }
+    },
+    {
+      "timestamp": 1797916462.9010174,
+      "worker": {
+        "stage": "prepared",
+        "payload": "2213948f669f12375658ec584748f0375a7df02469f86de07770ef7aff312903"
+      }
+    },
+    {
+      "timestamp": 1797916462.9010355,
+      "worker": {
+        "run": "1",
+        "stage": "starting",
+        "requested": "mesa",
+        "api": "osmesa"
+      }
+    },
+    {
+      "timestamp": 1797916462.9010532,
+      "worker": {
+        "run": "1",
+        "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+      }
+    },
+    {
+      "timestamp": 1797916462.901078,
+      "run": "1",
+      "bad": [
+        "reset",
+        "video.robot0_agentview_left",
+        "video.robot0_agentview_right",
+        "video.robot0_eye_in_hand"
+      ],
+      "renderer": {
+        "mujoco": "3.3.1",
+        "gpu_driver": "NVIDIA L40S, 595.112.07",
+        "context_api": "osmesa",
+        "gl_vendor": "Mesa/X.org",
+        "gl_renderer": "llvmpipe (LLVM 15.0.6, 256 bits)",
+        "gl_version": "4.5 (Compatibility Profile) Mesa 22.3.6"
+      },
+      "verified": null
+    },
+    {
+      "timestamp": 1797916462.9011009,
+      "worker": {
+        "run": "1",
+        "code": 0
+      }
+    },
+    {
+      "timestamp": 1797916462.901119,
+      "worker": {
+        "run": "2",
+        "stage": "starting",
+        "requested": "nvidia",
+        "api": "egl"
+      }
+    },
+    {
+      "timestamp": 1797916462.9011347,
+      "worker": {
+        "run": "2",
+        "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+      }
+    },
+    {
+      "timestamp": 1797916462.901155,
+      "run": "2",
+      "bad": [
+        "reset",
+        "video.robot0_agentview_left"
+      ],
+      "renderer": {
+        "mujoco": "3.3.1",
+        "gpu_driver": "NVIDIA L40S, 595.112.07",
+        "context_api": "egl",
+        "egl_vendor": "NVIDIA",
+        "egl_version": "1.5",
+        "gl_vendor": "NVIDIA Corporation",
+        "gl_renderer": "NVIDIA L40S/PCIe/SSE2",
+        "gl_version": "4.6.0 NVIDIA 595.112.07"
+      },
+      "verified": true
+    },
+    {
+      "timestamp": 1797916462.9012156,
+      "worker": {
+        "run": "2",
+        "code": 0
+      }
+    },
+    {
+      "timestamp": 1797916462.9012327,
+      "worker": {
+        "stage": "finished"
+      }
+    },
+    {
+      "timestamp": 1797916466.481347,
+      "confirmed_absent": true
+    },
+    {
+      "timestamp": 1797916468.1222284,
+      "audit": {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-8q5t75nIRmapVVOS2TBBTk",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797916468.1220293
+      }
+    }
+  ],
+  "independent_cleanup": {
+    "modal": [
+      {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-nBaaZ4zClWXwZx6frSAS7r",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797913955.0079043
+      },
+      {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-Z2C0SHf8cWTk6QqijfQRsK",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797914860.1592085
+      },
+      {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-lNFuxyI3nWB1TDqJA4fLBQ",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797915437.7939818
+      },
+      {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-8q5t75nIRmapVVOS2TBBTk",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797916474.0938463
+      }
+    ],
+    "runpod": [
+      {
+        "pod": "x0v6opwfxgpkk6",
+        "absent": true,
+        "billing": []
+      },
+      {
+        "pod": "ktuuncc0kv4z0w",
+        "absent": true,
+        "billing": []
+      }
+    ]
+  },
+  "source_sha256": {
+    "tools/dev1150_worker.py": "1cdd736728dd8409826530367c77d064c64353c939873999e5e4aee1c03c5cbc",
+    "coppertop/mechanism_robocasa.py": "7652bfab3f05777293b2d9c30d0ff0e5ecfca6ab7093cd27b584c28036a7320a",
+    "coppertop/task_trace.py": "a94248b75488e6c0a5f07e91d97e06bfa6ff129612cc8587a9eba68c51a14ed6"
+  },
+  "previous_receipt": "live-renderers.json",
+  "driver_capabilities_requested": "compute,utility,graphics",
+  "python_hash_seed": 1,
+  "bootstrap_sha256": "aff5b520e4be33db9d470b8afc947607d42b9e3cab94a89069b4eec58f5b36c9",
+  "pixel_totals": {
+    "software_vs_execute16": {
+      "raw": {
+        "changed_pixels": 152258,
+        "changed_channels": 431960,
+        "above_one": 265056,
+        "increased": 419199,
+        "sum_abs": 902700,
+        "max_abs": 89
+      },
+      "cropped": {
+        "changed_pixels": 155190,
+        "changed_channels": 442854,
+        "above_one": 269155,
+        "increased": 430298,
+        "sum_abs": 874620,
+        "max_abs": 65
+      }
+    },
+    "hardware_vs_execute16": {
+      "raw": {
+        "changed_pixels": 1,
+        "changed_channels": 1,
+        "above_one": 0,
+        "increased": 0,
+        "sum_abs": 1,
+        "max_abs": 1
+      },
+      "cropped": {
+        "changed_pixels": 0,
+        "changed_channels": 0,
+        "above_one": 0,
+        "increased": 0,
+        "sum_abs": 0,
+        "max_abs": 0
+      }
+    },
+    "hardware_vs_software": {
+      "raw": {
+        "changed_pixels": 152258,
+        "changed_channels": 431960,
+        "above_one": 265057,
+        "increased": 12761,
+        "sum_abs": 902701,
+        "max_abs": 89
+      },
+      "cropped": {
+        "changed_pixels": 155190,
+        "changed_channels": 442854,
+        "above_one": 269155,
+        "increased": 12556,
+        "sum_abs": 874620,
+        "max_abs": 65
+      }
+    }
+  },
+  "cap_usd": 2,
+  "billed_usd": null,
+  "estimates_usd": {
+    "transfer_payload": 1.002782929800451,
+    "runpod_compute": 0.2552185654004415,
+    "modal_cpu_app_lifetime": 0.3361726288228432
+  },
+  "short_left_crosscheck": {
+    "attempt": "mechanism-952f11829e024222",
+    "npy_sha256": "b4937e6b1b2083b8417a0980dc7a4f7c924dc475d378d9e2d18b8aa39d159350",
+    "raw_sha256": "64c893526cb7c91f8edd832f98a0f75afa72231c722d08b7c602d27b849be544",
+    "x": 149,
+    "y": 86,
+    "channel": "green",
+    "execute16": 79,
+    "nvidia": 78
+  },
+  "billing_note": "Partial provider billing only. Estimates use quoted rates and elapsed times, including CPU App lifetime beyond sandbox shutdown, and exclude disk and network overhead."
+}

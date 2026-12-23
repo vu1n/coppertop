@@ -53,3 +53,8 @@ The [paired performance pilot](docs/performance-eval.md) compares the official
 model and saved one-update head on two matched CoffeeSetupMug seeds. Its bounded
 cloud controller validates cached inputs on CPU before GPU admission. Offline
 preparation is available; paid execution requires the exact budget-bound approval.
+
+The [DEV1150 replay review](docs/replay-review/README.md) traces four
+preprocessed image differences to three raw camera values. It includes the
+offline checks and paired NVIDIA results through control 16. Strict replay
+still requires an exact match.

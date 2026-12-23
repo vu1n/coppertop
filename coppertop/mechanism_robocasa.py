@@ -6,6 +6,7 @@ import numpy as np
 
 from .chords import canonical, digest
 from .mechanism import Frame, native_actions
+from .task_trace import field_index
 
 
 def evidence(value, omissions, path='', depth=0):
@@ -39,7 +40,8 @@ def evidence(value, omissions, path='', depth=0):
 
 
 class RoboCasaReplay:
-    def __init__(self):
+    def __init__(self, *, trace_task=False):
+        self.trace_task = trace_task
         from .performance_runtime import load_official, simulator_gate
         simulator_gate()
         self.entry = load_official('entry')
@@ -115,8 +117,12 @@ class RoboCasaReplay:
         components = []
         for key, value in values.items():
             missing = []
-            components.append((key, digest(canonical({'value': evidence(value, missing, key)}))))
+            projected = evidence(value, missing, key)
+            components.append((key, digest(canonical({'value': projected}))))
             self.coverage['omissions'][key] = sorted(set(missing))
+            if key == 'task' and getattr(self, 'trace_task', False):
+                # Index the same projection after hashing. Never resample the simulator.
+                self.task_index = field_index(projected, missing)
         return Frame(self.index, self.index * self.control_ns, tuple(components), *self.flags)
 
     def close(self):

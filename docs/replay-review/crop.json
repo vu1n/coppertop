@@ -1,0 +1,37 @@
+{
+  "pillow": "13.0.0",
+  "crop_ratio": 0.95,
+  "resampling": "bilinear",
+  "compared_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "rgb_differences": [
+    {
+      "frame": 4,
+      "camera": "video.robot0_agentview_right",
+      "x": 29,
+      "y": 77,
+      "channel": "G",
+      "execute16": 49,
+      "execute8": 48
+    },
+    {
+      "frame": 4,
+      "camera": "video.robot0_agentview_right",
+      "x": 30,
+      "y": 77,
+      "channel": "G",
+      "execute16": 56,
+      "execute8": 55
+    }
+  ],
+  "frame4_history_rgb_exact": false
+}

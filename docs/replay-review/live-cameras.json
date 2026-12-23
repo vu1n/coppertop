@@ -1,0 +1,629 @@
+{
+  "decision": "park",
+  "first_divergence_step": 0,
+  "controls_executed": 0,
+  "policy_calls": 0,
+  "reference": "mechanism-3ae4005ef2000970",
+  "expected_reset": {
+    "step": 0,
+    "time_ns": 0,
+    "flags": [
+      false,
+      false,
+      false
+    ],
+    "arrays": {
+      "state.base_position": [
+        "float32",
+        [
+          3
+        ],
+        "17b2032d0f0c09f8566a8cef720706d5bfefede5d6f71ecd1c81b106c4934cef"
+      ],
+      "state.base_rotation": [
+        "float32",
+        [
+          4
+        ],
+        "16516fa9aa61f3c7dca1bf865d504725e4da617525914e972ee421d19c2e6588"
+      ],
+      "state.end_effector_position_relative": [
+        "float32",
+        [
+          3
+        ],
+        "ff153769e0df5512119a3af234feb4cd7957b96bb56f6e9b7ca6d6986f1bddfa"
+      ],
+      "state.end_effector_rotation_relative": [
+        "float32",
+        [
+          4
+        ],
+        "1564ae57a3c2bae65a4987dc199922154b86df7418870bd1eca3be9f5ddf9abf"
+      ],
+      "state.gripper_qpos": [
+        "float32",
+        [
+          2
+        ],
+        "807d7488cce3e52b09d7d447f2dcf38402abefcaa1648d3c22ea442d08b644ae"
+      ],
+      "video.robot0_agentview_left": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "16e8cf30342a9cae8daf401e52842493ad6b42dea080c492a685c90b47310c29"
+      ],
+      "video.robot0_agentview_right": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "42dff0acc56dd20422fdb459c08e265d230cb2aa5bd911d00b5c4cf12ff77bbe"
+      ],
+      "video.robot0_eye_in_hand": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "ff9f583e7edb210da22ef3ec0a7a6969d1cba7b30c37dd9d938f0b381e28632e"
+      ]
+    },
+    "instruction": "0fd4c8c9fc01e7eef776603b9946d6919c20bc955b11aa98d1fe85b765565f95",
+    "reset": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69"
+  },
+  "events": [
+    {
+      "timestamp": 1797910541.3879585,
+      "name": "ct-replay-07fdbd269aac",
+      "rates": {
+        "cpu_hour_cost_windows_sandbox": "0.212850",
+        "egress_gib_cost": "0.04000",
+        "gpu_hour_cost_l40s": "1.99000",
+        "cpu_hour_cost_sandbox": "0.141900",
+        "mem_gib_hour_cost_windows_sandbox": "0.024000",
+        "mem_gib_hour_cost_sandbox": "0.024000"
+      },
+      "reservation": "1.83095000",
+      "cap": 2,
+      "payload": "1447ceb39c8435bfa2404aef7eab59d86a91f495f2257fa344d0659fd641160e",
+      "image": "im-uMab88d0cwA6MALkcTf5VW"
+    },
+    {
+      "timestamp": 1797910541.9092755,
+      "app": "ap-OhGtfmchLbY2n7U00CX79r"
+    },
+    {
+      "timestamp": 1797910542.5433323,
+      "sandbox": "sb-Gbx047ZuHCM3T9gdgTHQgw"
+    },
+    {
+      "timestamp": 1797910714.5063112,
+      "status": 1,
+      "exitcode": 0
+    },
+    {
+      "timestamp": 1797910714.508383,
+      "stage": "prepared",
+      "payload": "1447ceb39c8435bfa2404aef7eab59d86a91f495f2257fa344d0659fd641160e"
+    },
+    {
+      "timestamp": 1797910714.5094411,
+      "run": "1",
+      "stage": "starting"
+    },
+    {
+      "timestamp": 1797910714.5101202,
+      "run": "1",
+      "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+    },
+    {
+      "timestamp": 1797910714.5110395,
+      "run": "1",
+      "frame": {
+        "step": 0,
+        "components": {
+          "controller": "334528b5873d10bf3396c502ca0b26d01b3c8f8f26fe6e0bee2a4420981331f7",
+          "history": "17cece326f711dceefb8e2353cb85b8853697ca3723ecdb519bda8d2356f7833",
+          "model": "d60dbdfdc05a94c14acdcdb98da7491196d94d5eada2d0b84483377b96d239ae",
+          "observables": "c580149205323efb6b63f1b1af6233a38e152660c335888a2760c67df1cf1877",
+          "observation": "6e2aa92bbbae44b5413d0af2b24f820c6668cda3d1682eceaf622d685945d9df",
+          "physics": "27afe3604f18ff842ac3ef1184ecff9976edec74568dd00f3a58998767dc87fe",
+          "rng": "a8188c203a6cf4f622c7160bb52cb3bb3d0b1894d224b470e6d8c5ba2d863197",
+          "task": "683db97bddb749ddf7e5e3442c41c2ae12602e0ca068850950092b3c620780fc"
+        },
+        "source_mismatches": [
+          "reset",
+          "state.end_effector_rotation_relative",
+          "video.robot0_agentview_left",
+          "video.robot0_agentview_right",
+          "video.robot0_eye_in_hand"
+        ],
+        "repeat_mismatches": [],
+        "actual": {
+          "state.end_effector_rotation_relative": [
+            "float32",
+            [
+              4
+            ],
+            "74be74f5cf99fbbb734d3c9f50cf93b1eb07078c4af6fa35925455b1d9ebde15"
+          ],
+          "video.robot0_agentview_left": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "48512084bcf0a8fac800a2efb9eac87c596da68cff52fbcd296dcb07f74131c8"
+          ],
+          "video.robot0_agentview_right": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "ac97dcbc95c1f1db0e6bfabb01a18c70695c78a0568c6b10356eafd01c531fa2"
+          ],
+          "video.robot0_eye_in_hand": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "563ba5af6cdf11d344d0ab05f811b86b99adfcf0020251d718798c4e57e31d24"
+          ]
+        },
+        "reset": "d8e560193227c05ac9ab834d46024210f4b887b5c269def9fa77daa04c559f8f",
+        "reset_diagnostic": {
+          "reset_with_archive_rgb": "20097940493fe93b66b78c22a90f9f5951be7e5a2202671651be4c74bc8ebb25",
+          "cameras": {
+            "video.robot0_agentview_left": {
+              "raw": {
+                "changed_pixels": 54331,
+                "changed_channels": 152736,
+                "max_abs": 89,
+                "above_one": 97266,
+                "increased": 147910,
+                "sum_abs": 344321
+              },
+              "cropped": {
+                "changed_pixels": 55016,
+                "changed_channels": 155864,
+                "max_abs": 65,
+                "above_one": 99294,
+                "increased": 150927,
+                "sum_abs": 331734
+              }
+            },
+            "video.robot0_agentview_right": {
+              "raw": {
+                "changed_pixels": 54683,
+                "changed_channels": 156539,
+                "max_abs": 67,
+                "above_one": 107352,
+                "increased": 152217,
+                "sum_abs": 342679
+              },
+              "cropped": {
+                "changed_pixels": 55242,
+                "changed_channels": 159048,
+                "max_abs": 57,
+                "above_one": 109036,
+                "increased": 155076,
+                "sum_abs": 330337
+              }
+            },
+            "video.robot0_eye_in_hand": {
+              "raw": {
+                "changed_pixels": 43244,
+                "changed_channels": 122685,
+                "max_abs": 76,
+                "above_one": 60438,
+                "increased": 119072,
+                "sum_abs": 215701
+              },
+              "cropped": {
+                "changed_pixels": 44932,
+                "changed_channels": 127942,
+                "max_abs": 57,
+                "above_one": 60825,
+                "increased": 124295,
+                "sum_abs": 212549
+              }
+            }
+          },
+          "pillow": "12.3.0",
+          "layout": 56,
+          "style": 43,
+          "boxes": 23,
+          "independent_box_rngs": 17
+        }
+      }
+    },
+    {
+      "timestamp": 1797910714.5115595,
+      "run": "1",
+      "code": 0
+    },
+    {
+      "timestamp": 1797910714.5120656,
+      "run": "2",
+      "stage": "starting"
+    },
+    {
+      "timestamp": 1797910714.512911,
+      "run": "2",
+      "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+    },
+    {
+      "timestamp": 1797910714.5136192,
+      "run": "2",
+      "frame": {
+        "step": 0,
+        "components": {
+          "controller": "334528b5873d10bf3396c502ca0b26d01b3c8f8f26fe6e0bee2a4420981331f7",
+          "history": "17cece326f711dceefb8e2353cb85b8853697ca3723ecdb519bda8d2356f7833",
+          "model": "d60dbdfdc05a94c14acdcdb98da7491196d94d5eada2d0b84483377b96d239ae",
+          "observables": "c580149205323efb6b63f1b1af6233a38e152660c335888a2760c67df1cf1877",
+          "observation": "6e2aa92bbbae44b5413d0af2b24f820c6668cda3d1682eceaf622d685945d9df",
+          "physics": "27afe3604f18ff842ac3ef1184ecff9976edec74568dd00f3a58998767dc87fe",
+          "rng": "a8188c203a6cf4f622c7160bb52cb3bb3d0b1894d224b470e6d8c5ba2d863197",
+          "task": "03cbba8121240c77b455add21ba0fef1df4f4b068e5668a2e5609e50d74f0304"
+        },
+        "source_mismatches": [
+          "reset",
+          "state.end_effector_rotation_relative",
+          "video.robot0_agentview_left",
+          "video.robot0_agentview_right",
+          "video.robot0_eye_in_hand"
+        ],
+        "repeat_mismatches": [
+          "task"
+        ],
+        "actual": {
+          "state.end_effector_rotation_relative": [
+            "float32",
+            [
+              4
+            ],
+            "74be74f5cf99fbbb734d3c9f50cf93b1eb07078c4af6fa35925455b1d9ebde15"
+          ],
+          "video.robot0_agentview_left": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "48512084bcf0a8fac800a2efb9eac87c596da68cff52fbcd296dcb07f74131c8"
+          ],
+          "video.robot0_agentview_right": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "ac97dcbc95c1f1db0e6bfabb01a18c70695c78a0568c6b10356eafd01c531fa2"
+          ],
+          "video.robot0_eye_in_hand": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "563ba5af6cdf11d344d0ab05f811b86b99adfcf0020251d718798c4e57e31d24"
+          ]
+        },
+        "task_diagnostic": {
+          "counts": {
+            "changed": 36
+          },
+          "samples": [
+            {
+              "kind": "changed",
+              "owner": [
+                "env_fields",
+                "object_cfgs"
+              ],
+              "before_type": "str",
+              "after_type": "str",
+              "path_id": "af5f57d664f4b381"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "env_fields",
+                "object_cfgs"
+              ],
+              "before_type": "str",
+              "after_type": "str",
+              "path_id": "8d32682b04087b88"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_de1fa328e941",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "085820af696db57b"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_de1fa328e941",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "7ed5f121a07b2454"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_0b15cb0ddb97",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "1958f6cf7328e968"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_0b15cb0ddb97",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "4815aa642fca4763"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_77a3da9e8d11",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "4a1a0250093035ad"
+            },
+            {
+              "kind": "changed",
+              "owner": [
+                "fixtures",
+                "fixture_77a3da9e8d11",
+                "rng"
+              ],
+              "before_type": "int",
+              "after_type": "int",
+              "path_id": "939a578d3c1b6a80"
+            }
+          ],
+          "owners_total": 18,
+          "top_owners": [
+            [
+              [
+                "env_fields",
+                "object_cfgs"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_de1fa328e941",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_0b15cb0ddb97",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_77a3da9e8d11",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_56a0d02fe09d",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_04faf278155d",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_bf0e04145fdb",
+                "rng"
+              ],
+              2
+            ],
+            [
+              [
+                "fixtures",
+                "fixture_3350f356b951",
+                "rng"
+              ],
+              2
+            ]
+          ],
+          "same_leaf_multiset": false,
+          "omissions_added": 0,
+          "omissions_removed": 0
+        },
+        "reset": "d8e560193227c05ac9ab834d46024210f4b887b5c269def9fa77daa04c559f8f",
+        "reset_diagnostic": {
+          "reset_with_archive_rgb": "20097940493fe93b66b78c22a90f9f5951be7e5a2202671651be4c74bc8ebb25",
+          "cameras": {
+            "video.robot0_agentview_left": {
+              "raw": {
+                "changed_pixels": 54331,
+                "changed_channels": 152736,
+                "max_abs": 89,
+                "above_one": 97266,
+                "increased": 147910,
+                "sum_abs": 344321
+              },
+              "cropped": {
+                "changed_pixels": 55016,
+                "changed_channels": 155864,
+                "max_abs": 65,
+                "above_one": 99294,
+                "increased": 150927,
+                "sum_abs": 331734
+              }
+            },
+            "video.robot0_agentview_right": {
+              "raw": {
+                "changed_pixels": 54683,
+                "changed_channels": 156539,
+                "max_abs": 67,
+                "above_one": 107352,
+                "increased": 152217,
+                "sum_abs": 342679
+              },
+              "cropped": {
+                "changed_pixels": 55242,
+                "changed_channels": 159048,
+                "max_abs": 57,
+                "above_one": 109036,
+                "increased": 155076,
+                "sum_abs": 330337
+              }
+            },
+            "video.robot0_eye_in_hand": {
+              "raw": {
+                "changed_pixels": 43244,
+                "changed_channels": 122685,
+                "max_abs": 76,
+                "above_one": 60438,
+                "increased": 119072,
+                "sum_abs": 215701
+              },
+              "cropped": {
+                "changed_pixels": 44932,
+                "changed_channels": 127942,
+                "max_abs": 57,
+                "above_one": 60825,
+                "increased": 124295,
+                "sum_abs": 212549
+              }
+            }
+          },
+          "pillow": "12.3.0",
+          "layout": 56,
+          "style": 43,
+          "boxes": 23,
+          "independent_box_rngs": 17
+        }
+      }
+    },
+    {
+      "timestamp": 1797910714.514368,
+      "run": "2",
+      "code": 0
+    },
+    {
+      "timestamp": 1797910714.5149672,
+      "stage": "finished"
+    },
+    {
+      "timestamp": 1797910714.5154135,
+      "stdout_bytes": 7130
+    },
+    {
+      "timestamp": 1797910715.5435305,
+      "audit": {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-OhGtfmchLbY2n7U00CX79r",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797910715.543276
+      }
+    }
+  ],
+  "independent_cleanup": {
+    "confirmed": true,
+    "workspace": "vu-31241",
+    "environment": "main",
+    "app_id": "ap-OhGtfmchLbY2n7U00CX79r",
+    "app_stopped": true,
+    "active_containers": 0,
+    "active_sandboxes": 0,
+    "sandbox_backend": "V1",
+    "audited_at": 1797910721.5275917
+  },
+  "billed_usd": null,
+  "source_sha256": {
+    "tools/dev1150_worker.py": "3ee8bfed91a84ae3fe92ca1cb0898e4de7f211da41fb9852cbeb58332bac250d",
+    "coppertop/mechanism_robocasa.py": "7652bfab3f05777293b2d9c30d0ff0e5ecfca6ab7093cd27b584c28036a7320a",
+    "coppertop/task_trace.py": "a94248b75488e6c0a5f07e91d97e06bfa6ff129612cc8587a9eba68c51a14ed6"
+  },
+  "resources": {
+    "gpu": "L40S",
+    "cpu": 4,
+    "memory_mib": 65536,
+    "timeout_seconds": 600,
+    "network_blocked": true
+  },
+  "previous_receipt": "live-fields.json",
+  "camera_totals": {
+    "raw": {
+      "changed_pixels": 152258,
+      "changed_channels": 431960,
+      "above_one": 265056,
+      "increased": 419199,
+      "sum_abs": 902701,
+      "max_abs": 89
+    },
+    "cropped": {
+      "changed_pixels": 155190,
+      "changed_channels": 442854,
+      "above_one": 269155,
+      "increased": 430298,
+      "sum_abs": 874620,
+      "max_abs": 65
+    }
+  }
+}

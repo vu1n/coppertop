@@ -1,0 +1,300 @@
+{
+  "decision": "park",
+  "first_divergence_step": 0,
+  "controls_executed": 0,
+  "policy_calls": 0,
+  "reference": "mechanism-3ae4005ef2000970",
+  "expected_reset": {
+    "step": 0,
+    "time_ns": 0,
+    "flags": [
+      false,
+      false,
+      false
+    ],
+    "arrays": {
+      "state.base_position": [
+        "float32",
+        [
+          3
+        ],
+        "17b2032d0f0c09f8566a8cef720706d5bfefede5d6f71ecd1c81b106c4934cef"
+      ],
+      "state.base_rotation": [
+        "float32",
+        [
+          4
+        ],
+        "16516fa9aa61f3c7dca1bf865d504725e4da617525914e972ee421d19c2e6588"
+      ],
+      "state.end_effector_position_relative": [
+        "float32",
+        [
+          3
+        ],
+        "ff153769e0df5512119a3af234feb4cd7957b96bb56f6e9b7ca6d6986f1bddfa"
+      ],
+      "state.end_effector_rotation_relative": [
+        "float32",
+        [
+          4
+        ],
+        "1564ae57a3c2bae65a4987dc199922154b86df7418870bd1eca3be9f5ddf9abf"
+      ],
+      "state.gripper_qpos": [
+        "float32",
+        [
+          2
+        ],
+        "807d7488cce3e52b09d7d447f2dcf38402abefcaa1648d3c22ea442d08b644ae"
+      ],
+      "video.robot0_agentview_left": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "16e8cf30342a9cae8daf401e52842493ad6b42dea080c492a685c90b47310c29"
+      ],
+      "video.robot0_agentview_right": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "42dff0acc56dd20422fdb459c08e265d230cb2aa5bd911d00b5c4cf12ff77bbe"
+      ],
+      "video.robot0_eye_in_hand": [
+        "uint8",
+        [
+          256,
+          256,
+          3
+        ],
+        "ff9f583e7edb210da22ef3ec0a7a6969d1cba7b30c37dd9d938f0b381e28632e"
+      ]
+    },
+    "instruction": "0fd4c8c9fc01e7eef776603b9946d6919c20bc955b11aa98d1fe85b765565f95",
+    "reset": "0c98d63b4c5e5bbb275539cab06f4a4634fea4da24309430826ef8cac7a71a69"
+  },
+  "events": [
+    {
+      "timestamp": 1797903536.609566,
+      "name": "ct-replay-2a7001799ee2",
+      "rates": {
+        "mem_gib_hour_cost_windows_sandbox": "0.024000",
+        "gpu_hour_cost_l40s": "1.99000",
+        "mem_gib_hour_cost_sandbox": "0.024000",
+        "cpu_hour_cost_windows_sandbox": "0.212850",
+        "egress_gib_cost": "0.04000",
+        "cpu_hour_cost_sandbox": "0.141900"
+      },
+      "reservation": "1.83095000",
+      "cap": 2,
+      "payload": "37b65fccc20a7a12229c1fab77fde59a131a3a21dd4c548bb79df7a2001c0a93",
+      "image": "im-uMab88d0cwA6MALkcTf5VW"
+    },
+    {
+      "timestamp": 1797903536.8147354,
+      "app": "ap-D1XaqN8qsTYln2OR7f4PHJ"
+    },
+    {
+      "timestamp": 1797903537.4715703,
+      "sandbox": "sb-qDgQHFCzB2MdXdanyvw9y8"
+    },
+    {
+      "timestamp": 1797903665.0355983,
+      "status": 1,
+      "exitcode": 0
+    },
+    {
+      "timestamp": 1797903665.0365932,
+      "stage": "prepared",
+      "payload": "37b65fccc20a7a12229c1fab77fde59a131a3a21dd4c548bb79df7a2001c0a93"
+    },
+    {
+      "timestamp": 1797903665.037185,
+      "run": "1",
+      "stage": "starting"
+    },
+    {
+      "timestamp": 1797903665.0377696,
+      "run": "1",
+      "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+    },
+    {
+      "timestamp": 1797903665.038419,
+      "run": "1",
+      "frame": {
+        "step": 0,
+        "components": {
+          "controller": "e09bf5b19fb4af47ce86a74215aa6dbfc187a7a3986746526fe7dd775a2b4b7c",
+          "history": "9074b430b32f2bb31084345c15b5b09c0177171bb239ab9bc534f86e3fb2fa55",
+          "model": "a19858b6f68b517a8d73d581e1f0fca507056b2467bc2415cdaf617c7e39c7c2",
+          "observables": "d43b4a475addca8370a1d2d4567ba03a9e3782cfddfb6711cb44431a395f8b5b",
+          "observation": "65a652f9ed226e78fa057d7ba48f75ee9e6e294c1090475dce6a8bc6fa7976b1",
+          "physics": "5623cd2cc2d9a875df7df0cf01469498b96fdeb44e88df7514277f9428dbb4dc",
+          "rng": "a8188c203a6cf4f622c7160bb52cb3bb3d0b1894d224b470e6d8c5ba2d863197",
+          "task": "7336935d43a3262d9d66a174df8d936c3a2d198e2fd8730086518237935970ff"
+        },
+        "source_mismatches": [
+          "reset",
+          "video.robot0_agentview_left",
+          "video.robot0_agentview_right",
+          "video.robot0_eye_in_hand"
+        ],
+        "repeat_mismatches": [],
+        "actual": {
+          "video.robot0_agentview_left": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "48512084bcf0a8fac800a2efb9eac87c596da68cff52fbcd296dcb07f74131c8"
+          ],
+          "video.robot0_agentview_right": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "ac97dcbc95c1f1db0e6bfabb01a18c70695c78a0568c6b10356eafd01c531fa2"
+          ],
+          "video.robot0_eye_in_hand": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "61c3dfed0a7e97a52d9bd242678b78c8005612fdb70b986e633cf79a63628c49"
+          ]
+        },
+        "reset": "178e73575725978c535c5ab6e961a22f02899c1d5cb9b41f42ceff62b01d605e"
+      }
+    },
+    {
+      "timestamp": 1797903665.038983,
+      "run": "1",
+      "code": 0
+    },
+    {
+      "timestamp": 1797903665.0394807,
+      "run": "2",
+      "stage": "starting"
+    },
+    {
+      "timestamp": 1797903665.040006,
+      "run": "2",
+      "diagnostic": "COVERAGE {\"physics\": 0, \"model\": 0, \"task\": 1850, \"controller\": 12, \"rng\": 0, \"observables\": 92, \"history\": 0, \"observation\": 0}"
+    },
+    {
+      "timestamp": 1797903665.040712,
+      "run": "2",
+      "frame": {
+        "step": 0,
+        "components": {
+          "controller": "e09bf5b19fb4af47ce86a74215aa6dbfc187a7a3986746526fe7dd775a2b4b7c",
+          "history": "9074b430b32f2bb31084345c15b5b09c0177171bb239ab9bc534f86e3fb2fa55",
+          "model": "a19858b6f68b517a8d73d581e1f0fca507056b2467bc2415cdaf617c7e39c7c2",
+          "observables": "d43b4a475addca8370a1d2d4567ba03a9e3782cfddfb6711cb44431a395f8b5b",
+          "observation": "65a652f9ed226e78fa057d7ba48f75ee9e6e294c1090475dce6a8bc6fa7976b1",
+          "physics": "5623cd2cc2d9a875df7df0cf01469498b96fdeb44e88df7514277f9428dbb4dc",
+          "rng": "a8188c203a6cf4f622c7160bb52cb3bb3d0b1894d224b470e6d8c5ba2d863197",
+          "task": "f1899107c09e8fe9f060e39d5191bd2c7436118383712cd2c5802108ed99d09c"
+        },
+        "source_mismatches": [
+          "reset",
+          "video.robot0_agentview_left",
+          "video.robot0_agentview_right",
+          "video.robot0_eye_in_hand"
+        ],
+        "repeat_mismatches": [
+          "task"
+        ],
+        "actual": {
+          "video.robot0_agentview_left": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "48512084bcf0a8fac800a2efb9eac87c596da68cff52fbcd296dcb07f74131c8"
+          ],
+          "video.robot0_agentview_right": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "ac97dcbc95c1f1db0e6bfabb01a18c70695c78a0568c6b10356eafd01c531fa2"
+          ],
+          "video.robot0_eye_in_hand": [
+            "uint8",
+            [
+              256,
+              256,
+              3
+            ],
+            "61c3dfed0a7e97a52d9bd242678b78c8005612fdb70b986e633cf79a63628c49"
+          ]
+        },
+        "reset": "178e73575725978c535c5ab6e961a22f02899c1d5cb9b41f42ceff62b01d605e"
+      }
+    },
+    {
+      "timestamp": 1797903665.0411222,
+      "run": "2",
+      "code": 0
+    },
+    {
+      "timestamp": 1797903665.04189,
+      "stage": "finished"
+    },
+    {
+      "timestamp": 1797903665.0425167,
+      "stdout_bytes": 3115
+    },
+    {
+      "timestamp": 1797903665.9337559,
+      "audit": {
+        "confirmed": true,
+        "workspace": "vu-31241",
+        "environment": "main",
+        "app_id": "ap-D1XaqN8qsTYln2OR7f4PHJ",
+        "app_stopped": true,
+        "active_containers": 0,
+        "active_sandboxes": 0,
+        "sandbox_backend": "V1",
+        "audited_at": 1797903665.9335651
+      }
+    }
+  ],
+  "independent_cleanup": {
+    "confirmed": true,
+    "workspace": "vu-31241",
+    "environment": "main",
+    "app_id": "ap-D1XaqN8qsTYln2OR7f4PHJ",
+    "app_stopped": true,
+    "active_containers": 0,
+    "active_sandboxes": 0,
+    "sandbox_backend": "V1",
+    "audited_at": 1797903674.8279476
+  },
+  "billed_usd": null,
+  "worker_sha256": "38218ffc10b20fc35c11d134a2a23ce1b3d586f0fb48236cec15ced64ab71bc1",
+  "resources": {
+    "gpu": "L40S",
+    "cpu": 4,
+    "memory_mib": 65536,
+    "timeout_seconds": 600,
+    "network_blocked": true
+  }
+}
